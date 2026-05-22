@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_1dw7w"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_ipu38"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_2el76"]
+
+[sub_resource type="Resource" id="Resource_hyrde"]
+script = ExtResource("2_ipu38")
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("3_2el76")
+unit_id = "cure_sparkle"
+display_name = "Cure Sparkle"
+role = 2
+max_hp = 220
+attack_range = 3
+action_cooldown_ticks = 60
+keywords = Array[int]([6, 0])
+keyword_values = {
+0: 14,
+6: 20.0
+}
+themes = PackedStringArray("MagicalGirls")
+crit_chance = 15
+passive_trigger = 11
+passive_effects = Array[Resource]([SubResource("Resource_hyrde")])

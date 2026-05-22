@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_fh_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 3
+value = 5
+keyword = 4
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "feyhound"
+display_name = "Feyhound"
+rarity = -1
+role = 1
+cost = 0
+max_hp = 380
+action_cooldown_ticks = 18
+base_threat = 7
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 65,
+4: 10
+}
+target_mode = 3
+themes = PackedStringArray("fey-wild", "fey")
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_fh_passive")])

@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_f26o0"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_8v2v6"]
+
+[sub_resource type="Resource" id="Resource_m3uhs"]
+script = ExtResource("2_8v2v6")
+unit_id = "iron_sentinel"
+unit_level = 3
+board_pos = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_vxf1j"]
+script = ExtResource("2_8v2v6")
+unit_id = "plague_abomination"
+unit_level = 2
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_msms1"]
+script = ExtResource("2_8v2v6")
+unit_id = "storm_drake"
+unit_level = 3
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_sc77b"]
+script = ExtResource("2_8v2v6")
+unit_id = "elder_treant"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_yq3mq"]
+script = ExtResource("2_8v2v6")
+unit_id = "shadow_archon"
+unit_level = 2
+board_pos = Vector2i(6, 2)
+
+[resource]
+script = ExtResource("1_f26o0")
+round = 15
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_m3uhs"), SubResource("Resource_vxf1j"), SubResource("Resource_msms1"), SubResource("Resource_sc77b"), SubResource("Resource_yq3mq")])

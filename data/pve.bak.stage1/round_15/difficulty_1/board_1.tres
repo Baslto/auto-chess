@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_lennq"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_xnc26"]
+
+[sub_resource type="Resource" id="Resource_802w6"]
+script = ExtResource("2_xnc26")
+unit_id = "iron_sentinel"
+unit_level = 2
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_jn8bj"]
+script = ExtResource("2_xnc26")
+unit_id = "storm_drake"
+unit_level = 2
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_hvpf5"]
+script = ExtResource("2_xnc26")
+unit_id = "ancient_treant"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_0nesu"]
+script = ExtResource("2_xnc26")
+unit_id = "void_horror"
+board_pos = Vector2i(0, 2)
+
+[resource]
+script = ExtResource("1_lennq")
+round = 15
+units = Array[Resource]([SubResource("Resource_802w6"), SubResource("Resource_jn8bj"), SubResource("Resource_hvpf5"), SubResource("Resource_0nesu")])

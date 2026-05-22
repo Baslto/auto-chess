@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_rdm7o"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_lhjgk"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_n6fys"]
+
+[sub_resource type="Resource" id="Resource_cctje"]
+script = ExtResource("2_lhjgk")
+value = 4
+stat = "slow"
+
+[resource]
+script = ExtResource("3_n6fys")
+unit_id = "krake"
+display_name = "Krake"
+rarity = 1
+role = 2
+cost = 2
+max_hp = 280
+attack_range = 2
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([3, 4])
+keyword_values = {
+3: 20.0,
+4: 20.0
+}
+themes = PackedStringArray("Tiere", "Piraten")
+passive_trigger = 20
+passive_effects = Array[Resource]([SubResource("Resource_cctje")])

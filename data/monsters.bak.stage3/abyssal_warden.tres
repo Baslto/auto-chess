@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aw_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_aw_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_aw_ud"]
+
+[sub_resource type="Resource" id="Resource_aw_passive"]
+script = ExtResource("1_aw_aed")
+effect = 1
+target = 0
+value = 35
+keyword = 7
+
+[sub_resource type="Resource" id="Resource_aw_active_shield"]
+script = ExtResource("1_aw_aed")
+effect = 1
+target = 1
+value = 120
+keyword = 7
+
+[sub_resource type="Resource" id="Resource_aw_active_stun"]
+script = ExtResource("1_aw_aed")
+effect = 1
+target = 2
+value = 15
+keyword = 3
+
+[resource]
+script = ExtResource("3_aw_ud")
+unit_id = "abyssal_warden"
+display_name = "Abyssal Warden"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 1080
+base_threat = 13
+keywords = Array[int]([0, 7])
+keyword_values = {
+0: 125,
+7: 80
+}
+active_effects = Array[Resource]([SubResource("Resource_aw_active_shield"), SubResource("Resource_aw_active_stun")])
+mana_cost = 100
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_aw_passive")])

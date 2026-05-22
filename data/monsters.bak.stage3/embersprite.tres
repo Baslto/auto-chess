@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_smq1k"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="2_n1rv6"]
+
+[resource]
+script = ExtResource("2_n1rv6")
+unit_id = "embersprite"
+display_name = "Embersprite"
+rarity = -1
+role = 2
+cost = 0
+max_hp = 145
+attack_range = 3
+base_threat = 5
+keywords = Array[int]([1])
+keyword_values = {
+1: 2
+}

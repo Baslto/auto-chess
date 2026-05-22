@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_isdah"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_a31vx"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_bsiy1"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_l0o03"]
+
+[sub_resource type="Resource" id="Resource_6f2d3"]
+script = ExtResource("1_isdah")
+value = 15
+stat = "healing"
+condition_self_counter = "ally_death_count"
+condition_self_counter_min = 3
+
+[sub_resource type="Resource" id="Resource_3fvyw"]
+script = ExtResource("1_isdah")
+value = 15
+stat = "shield"
+condition_self_counter = "ally_death_count"
+condition_self_counter_min = 3
+
+[sub_resource type="Resource" id="Resource_d1oea"]
+script = ExtResource("1_isdah")
+value = 1
+stat = "action_targets"
+condition_self_counter = "ally_death_count"
+condition_self_counter_min = 3
+
+[sub_resource type="Resource" id="Resource_6xsp2"]
+script = ExtResource("2_a31vx")
+trigger = 7
+effects = Array[Resource]([SubResource("Resource_6f2d3"), SubResource("Resource_3fvyw"), SubResource("Resource_d1oea")])
+once_per_fight = true
+
+[resource]
+script = ExtResource("4_l0o03")
+unit_id = "jin_yong"
+display_name = "Jin-Yong"
+rarity = 3
+role = 3
+cost = 4
+max_hp = 500
+attack_range = 3
+action_cooldown_ticks = 140
+base_threat = 7
+keywords = Array[int]([5, 7])
+keyword_values = {
+5: 30,
+7: 20
+}
+themes = PackedStringArray("KoreanMurimReturner", "Xianxia")
+mana_cost = 70
+extra_passives = Array[Resource]([SubResource("Resource_6xsp2")])

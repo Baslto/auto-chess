@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://0s14n7uq50cd"]
+
+[ext_resource type="Script" path="res://scripts/shop/shop_slot.gd" id="1_shopslot"]
+[ext_resource type="PackedScene" uid="uid://cftiv0drsfgrm" path="res://scenes/large_unit_card.tscn" id="2_largecrd"]
+
+[node name="ShopSlot" type="VBoxContainer" unique_id=2006343906]
+size_flags_horizontal = 3
+script = ExtResource("1_shopslot")
+
+[node name="TopSpacer" type="Control" parent="." unique_id=799859019]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Card" parent="." unique_id=323164598 instance=ExtResource("2_largecrd")]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Placeholder" type="Panel" parent="." unique_id=1130810473]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BottomSpacer" type="Control" parent="." unique_id=2102606891]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BuyButton" type="Button" parent="." unique_id=30702296]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "? Gold"

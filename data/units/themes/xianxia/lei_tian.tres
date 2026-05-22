@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_4wys1"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_uqhoh"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ultye"]
+
+[sub_resource type="Resource" id="Resource_aemns"]
+script = ExtResource("2_uqhoh")
+value = 1
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_ygyv3"]
+script = ExtResource("2_uqhoh")
+value = 1
+stat = "crit_chance"
+
+[resource]
+script = ExtResource("3_ultye")
+unit_id = "lei_tian"
+display_name = "Lei Tian"
+rarity = 3
+role = 2
+cost = 4
+max_hp = 320
+attack_range = 3
+action_cooldown_ticks = 80
+base_threat = 8
+keywords = Array[int]([0, 3])
+keyword_values = {
+0: 28,
+3: 20
+}
+themes = PackedStringArray("Xianxia")
+crit_chance = 10
+crit_damage_pct = 250
+passive_trigger = 20
+passive_effects = Array[Resource]([SubResource("Resource_aemns"), SubResource("Resource_ygyv3")])

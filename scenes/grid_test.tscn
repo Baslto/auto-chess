@@ -1,0 +1,512 @@
+[gd_scene format=3 uid="uid://kaf5grtr7rff"]
+
+[ext_resource type="PackedScene" uid="uid://c21lq7jj4af0g" path="res://scenes/small_unit_card_v2.tscn" id="1_card"]
+[ext_resource type="Script" uid="uid://cc3alkoyh7upd" path="res://scripts/ui/max_size_container.gd" id="2_maxsize"]
+[ext_resource type="Texture2D" uid="uid://cko71dsvvsnhq" path="res://assets/board-bg/chinese-board-bg.png" id="3_bg"]
+[ext_resource type="PackedScene" path="res://scenes/inspector_panel.tscn" id="4_inspector"]
+
+[sub_resource type="StyleBoxFlat" id="SB_enemy"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="SB_cell_enemy"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0.78, 0.2, 0.2, 0.25)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="SB_separator"]
+bg_color = Color(0.85, 0.7, 0.3, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_player"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="SB_cell_player"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(0.2, 0.4, 0.78, 0.25)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rk31g"]
+resource_local_to_scene = true
+bg_color = Color(0.118, 0.102, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.941, 0.302, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1283f"]
+resource_local_to_scene = true
+bg_color = Color(0.118, 0.102, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.941, 0.302, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5jvu7"]
+resource_local_to_scene = true
+bg_color = Color(0.118, 0.102, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.941, 0.302, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0mj6h"]
+resource_local_to_scene = true
+bg_color = Color(0.118, 0.102, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.941, 0.302, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_owp86"]
+resource_local_to_scene = true
+bg_color = Color(0.118, 0.102, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.941, 0.302, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_egplh"]
+resource_local_to_scene = true
+bg_color = Color(0.118, 0.102, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.941, 0.302, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_evu0c"]
+resource_local_to_scene = true
+bg_color = Color(0.118, 0.102, 0.09, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.941, 0.302, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_15ynj"]
+resource_local_to_scene = true
+bg_color = Color(0.09, 0.078, 0.067, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.6, 0.5, 0.3, 0.7)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+shadow_color = Color(0, 0, 0, 0.5)
+shadow_size = 8
+
+[node name="GridTest" type="Control" unique_id=1456496070]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="." unique_id=181869238]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MaxSize" type="Container" parent="." unique_id=1218494918]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_maxsize")
+max_size = Vector2(1000, 900)
+
+[node name="AspectRatio" type="AspectRatioContainer" parent="MaxSize" unique_id=2046271786]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+ratio = 1.11
+stretch_mode = 3
+
+[node name="VBox" type="VBoxContainer" parent="MaxSize/AspectRatio" unique_id=505773208]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="EnemyPanel" type="PanelContainer" parent="MaxSize/AspectRatio/VBox" unique_id=1312159118]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_enemy")
+
+[node name="EnemyGrid" type="GridContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel" unique_id=436822980]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 7
+
+[node name="Cell_0_0" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1166784475]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_0_1" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=49850809]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_0_2" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=215833241]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_0_3" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1579535294]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_0_4" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1788190779]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_0_5" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=386864876]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_0_6" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1295774521]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_1_0" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=2037211298]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_1_1" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=752235853]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_1_2" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=790953596]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_1_3" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1281855036]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_1_4" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1693003564]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_1_5" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1671500380]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_1_6" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=946711451]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_2_0" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=489406642]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_2_1" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=584629383]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_2_2" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1445771534]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_2_3" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=1795381243]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_2_4" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=289626194]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_2_5" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=50700228]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Cell_2_6" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/EnemyPanel/EnemyGrid" unique_id=607921103]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_enemy")
+
+[node name="Separator" type="HSeparator" parent="MaxSize/AspectRatio/VBox" unique_id=1798882130]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+theme_override_constants/separation = 6
+theme_override_styles/separator = SubResource("SB_separator")
+
+[node name="PlayerPanel" type="PanelContainer" parent="MaxSize/AspectRatio/VBox" unique_id=421405978]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_player")
+
+[node name="PlayerGrid" type="GridContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel" unique_id=1157630549]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 7
+
+[node name="Cell_3_0" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=587308547]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Card" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid/Cell_3_0" unique_id=1710462419 instance=ExtResource("1_card")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rk31g")
+preview_rarity = 0
+
+[node name="Cell_3_1" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=528187084]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Card" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid/Cell_3_1" unique_id=348055288 instance=ExtResource("1_card")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1283f")
+preview_rarity = 0
+
+[node name="Cell_3_2" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=904489476]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Card" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid/Cell_3_2" unique_id=1457958108 instance=ExtResource("1_card")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5jvu7")
+preview_rarity = 1
+
+[node name="Cell_3_3" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=319312687]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Card" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid/Cell_3_3" unique_id=2025254896 instance=ExtResource("1_card")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_0mj6h")
+preview_rarity = 1
+
+[node name="Cell_3_4" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=2037205918]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Card" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid/Cell_3_4" unique_id=718276906 instance=ExtResource("1_card")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_owp86")
+preview_rarity = 2
+
+[node name="Cell_3_5" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=222329464]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Card" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid/Cell_3_5" unique_id=266448343 instance=ExtResource("1_card")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_egplh")
+preview_rarity = 3
+
+[node name="Cell_3_6" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=313761813]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Card" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid/Cell_3_6" unique_id=1160999595 instance=ExtResource("1_card")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_evu0c")
+preview_rarity = 4
+
+[node name="Cell_4_0" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=1693274290]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_4_1" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=1989905527]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_4_2" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=686676919]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_4_3" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=441778118]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_4_4" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=275387599]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_4_5" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=1988324200]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_4_6" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=1189513009]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_5_0" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=855183409]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_5_1" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=1336658961]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_5_2" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=1619765824]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_5_3" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=666947799]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_5_4" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=1820405847]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_5_5" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=409559211]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="Cell_5_6" type="PanelContainer" parent="MaxSize/AspectRatio/VBox/PlayerPanel/PlayerGrid" unique_id=1414735827]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("SB_cell_player")
+
+[node name="InspectorPanel" parent="." unique_id=1620169762 instance=ExtResource("4_inspector")]
+anchors_preset = 6
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -71.0
+offset_right = 0.0
+offset_bottom = 71.0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_15ynj")

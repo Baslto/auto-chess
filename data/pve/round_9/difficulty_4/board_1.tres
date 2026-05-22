@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_6mr2b"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_qu48u"]
+
+[sub_resource type="Resource" id="Resource_i7fp4"]
+script = ExtResource("2_qu48u")
+unit_id = "soul_render"
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_8s5ln"]
+script = ExtResource("2_qu48u")
+unit_id = "demon_lord"
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_ov76n"]
+script = ExtResource("2_qu48u")
+unit_id = "ember_witch"
+board_pos = Vector2i(4, 1)
+
+[sub_resource type="Resource" id="Resource_risjk"]
+script = ExtResource("2_qu48u")
+unit_id = "hellforge_smith"
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_y5xuu"]
+script = ExtResource("2_qu48u")
+unit_id = "blood_cultist"
+unit_level = 2
+board_pos = Vector2i(3, 2)
+
+[resource]
+script = ExtResource("1_6mr2b")
+round = 9
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_i7fp4"), SubResource("Resource_8s5ln"), SubResource("Resource_ov76n"), SubResource("Resource_risjk"), SubResource("Resource_y5xuu")])

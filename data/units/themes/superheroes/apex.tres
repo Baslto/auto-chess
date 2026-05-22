@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_1u846"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_tflus"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_gf3u6"]
+
+[sub_resource type="Resource" id="Resource_xaebo"]
+script = ExtResource("2_tflus")
+value = 30
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_jnhmn"]
+script = ExtResource("2_tflus")
+value = 15
+stat = "crit_chance"
+
+[resource]
+script = ExtResource("3_gf3u6")
+unit_id = "apex"
+display_name = "Apex"
+rarity = 4
+cost = 5
+max_hp = 700
+action_cooldown_ticks = 100
+base_threat = 10
+keywords = Array[int]([0, 3])
+keyword_values = {
+0: 80,
+3: 20.0
+}
+themes = PackedStringArray("Superheroes")
+crit_chance = 20
+crit_damage_pct = 240
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_xaebo"), SubResource("Resource_jnhmn")])
+passive_once_per_fight = true

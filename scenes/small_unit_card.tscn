@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://bth0rcdpgheyg"]
+
+[ext_resource type="Script" path="res://scripts/ui/small_unit_card.gd" id="1"]
+
+[node name="SmallUnitCard" type="PanelContainer" unique_id=196281950]
+clip_contents = true
+custom_minimum_size = Vector2(80, 80)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1")
+
+[node name="Layout" type="VBoxContainer" parent="." unique_id=1133174846]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="Header" type="PanelContainer" parent="Layout" unique_id=102863178]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Margin" type="MarginContainer" parent="Layout/Header" unique_id=2018029147]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 4
+
+[node name="HBox" type="HBoxContainer" parent="Layout/Header/Margin" unique_id=1326724660]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="NameLabel" type="Label" parent="Layout/Header/Margin/HBox" unique_id=2039661817]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.929412, 0.901961, 0.862745, 1)
+theme_override_font_sizes/font_size = 17
+text = "Unit"
+clip_text = true
+
+[node name="LevelBadge" type="Label" parent="Layout/Header/Margin/HBox" unique_id=459297174]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 12
+text = "1"
+
+[node name="HpBar" type="Control" parent="Layout" unique_id=1935475375]
+clip_contents = true
+custom_minimum_size = Vector2(0, 17)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HpFill" type="ColorRect" parent="Layout/HpBar" unique_id=659754159]
+layout_mode = 0
+mouse_filter = 2
+color = Color(0.290196, 0.619608, 0.360784, 1)
+
+[node name="ShieldOverlay" type="ColorRect" parent="Layout/HpBar" unique_id=1078952151]
+visible = false
+layout_mode = 0
+mouse_filter = 2
+color = Color(0.392157, 0.705882, 1, 0.380392)
+
+[node name="HpValue" type="Label" parent="Layout/HpBar" unique_id=198523973]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.75)
+theme_override_font_sizes/font_size = 14
+text = "100/100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MpBar" type="Control" parent="Layout" unique_id=738060345]
+visible = false
+clip_contents = true
+custom_minimum_size = Vector2(0, 17)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MpFill" type="ColorRect" parent="Layout/MpBar" unique_id=2078852596]
+layout_mode = 0
+mouse_filter = 2
+color = Color(0.227451, 0.470588, 0.788235, 1)
+
+[node name="MpValue" type="Label" parent="Layout/MpBar" unique_id=1118895711]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.75)
+theme_override_font_sizes/font_size = 14
+text = "0/0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CdBar" type="Control" parent="Layout" unique_id=814636403]
+clip_contents = true
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CdFill" type="TextureRect" parent="Layout/CdBar" unique_id=432074789]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="ActionMargin" type="MarginContainer" parent="Layout" unique_id=1201105575]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 4
+
+[node name="ActionRow" type="HBoxContainer" parent="Layout/ActionMargin" unique_id=1536542279]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 3
+
+[node name="EffectMargin" type="MarginContainer" parent="Layout" unique_id=85709487]
+visible = false
+top_level = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 2
+
+[node name="EffectRow" type="HBoxContainer" parent="Layout/EffectMargin" unique_id=1371179799]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 3

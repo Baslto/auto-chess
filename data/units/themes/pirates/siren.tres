@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_3fa4d"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_8j433"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_vm5tn"]
+
+[sub_resource type="Resource" id="Resource_ts170"]
+script = ExtResource("2_8j433")
+value = 1
+stat = "poison"
+
+[resource]
+script = ExtResource("3_vm5tn")
+unit_id = "siren"
+display_name = "Siren"
+rarity = 3
+role = 2
+cost = 4
+max_hp = 380
+attack_range = 3
+action_cooldown_ticks = 100
+base_threat = 8
+keywords = Array[int]([2, 4])
+keyword_values = {
+2: 4,
+4: 30.0
+}
+themes = PackedStringArray("Piraten")
+passive_trigger = 19
+passive_effects = Array[Resource]([SubResource("Resource_ts170")])

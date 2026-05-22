@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_n0jrt"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_pc7ul"]
+
+[sub_resource type="Resource" id="Resource_wbnb7"]
+script = ExtResource("2_pc7ul")
+unit_id = "primal_titan"
+unit_level = 2
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_8ni12"]
+script = ExtResource("2_pc7ul")
+unit_id = "forest_warden"
+unit_level = 3
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_2uluc"]
+script = ExtResource("2_pc7ul")
+unit_id = "bone_devourer"
+unit_level = 3
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_e77rh"]
+script = ExtResource("2_pc7ul")
+unit_id = "pack_alpha"
+unit_level = 3
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_bla66"]
+script = ExtResource("2_pc7ul")
+unit_id = "venomfang_serpent"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_n0jrt")
+round = 24
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_wbnb7"), SubResource("Resource_8ni12"), SubResource("Resource_2uluc"), SubResource("Resource_e77rh"), SubResource("Resource_bla66")])

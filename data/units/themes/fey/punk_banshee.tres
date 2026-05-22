@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_va4yy"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_5sdl2"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_t3atn"]
+
+[sub_resource type="Resource" id="Resource_cvulj"]
+script = ExtResource("2_5sdl2")
+value = 1
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_m5euy"]
+script = ExtResource("2_5sdl2")
+value = 1
+stat = "poison"
+
+[resource]
+script = ExtResource("3_t3atn")
+unit_id = "punk_banshee"
+display_name = "Punk-Banshee"
+rarity = 1
+role = 2
+cost = 2
+max_hp = 240
+attack_range = 3
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 14,
+2: 2
+}
+themes = PackedStringArray("Fey", "Memes")
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_cvulj"), SubResource("Resource_m5euy")])

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_0jjm2"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_pxt0a"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_pfc7h"]
+
+[sub_resource type="Resource" id="Resource_qdv85"]
+script = ExtResource("2_pxt0a")
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("3_pfc7h")
+unit_id = "cabin_boy"
+display_name = "Cabin-Boy"
+role = 4
+max_hp = 220
+action_cooldown_ticks = 40
+keywords = Array[int]([2, 0])
+keyword_values = {
+0: 14,
+2: 1
+}
+themes = PackedStringArray("Piraten")
+crit_chance = 20
+crit_damage_pct = 220
+passive_trigger = 11
+passive_effects = Array[Resource]([SubResource("Resource_qdv85")])

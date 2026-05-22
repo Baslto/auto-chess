@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_8g0de"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_01w7n"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_mmp3f"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_m5b0x"]
+
+[sub_resource type="Resource" id="Resource_no1ph"]
+script = ExtResource("1_8g0de")
+effect = 7
+target = 14
+target_param = 1
+value = 6
+
+[sub_resource type="Resource" id="Resource_hofhs"]
+script = ExtResource("2_01w7n")
+trigger = 5
+effects = Array[Resource]([SubResource("Resource_no1ph")])
+
+[sub_resource type="Resource" id="Resource_y83w2"]
+script = ExtResource("1_8g0de")
+target = 1
+value = 5
+stat = "hp"
+condition_ally_theme = "Xianxia"
+
+[resource]
+script = ExtResource("4_m5b0x")
+unit_id = "bai_mei"
+display_name = "Bai Mei"
+rarity = 3
+role = 3
+cost = 4
+max_hp = 540
+attack_range = 3
+action_cooldown_ticks = 160
+base_threat = 7
+keywords = Array[int]([5, 6])
+keyword_values = {
+5: 38,
+6: 40
+}
+themes = PackedStringArray("Xianxia")
+mana_cost = 70
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_y83w2")])
+extra_passives = Array[Resource]([SubResource("Resource_hofhs")])

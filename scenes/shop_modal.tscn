@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://c8xm5e6fa7hw6"]
+
+[ext_resource type="Script" path="res://scripts/shop/shop_controller.gd" id="1_6s1oj"]
+[ext_resource type="PackedScene" path="res://scenes/shop_slot.tscn" id="2_04da6"]
+
+[node name="ShopModal" type="PanelContainer" unique_id=1136030413]
+script = ExtResource("1_6s1oj")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=1628408044]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="Top" type="HBoxContainer" parent="VBox" unique_id=2038283902]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Gold" type="Label" parent="VBox/Top" unique_id=255737704]
+layout_mode = 2
+text = "Gold: 0"
+
+[node name="Level" type="Label" parent="VBox/Top" unique_id=83323871]
+layout_mode = 2
+text = "Lvl 1"
+
+[node name="Spacer" type="Control" parent="VBox/Top" unique_id=1345760357]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Close" type="Button" parent="VBox/Top" unique_id=1378279734]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "✕"
+
+[node name="SlotsMargin" type="MarginContainer" parent="VBox" unique_id=987654321]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="Slots" type="HBoxContainer" parent="VBox/SlotsMargin" unique_id=446883339]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="Slot1" parent="VBox/SlotsMargin/Slots" unique_id=966076587 instance=ExtResource("2_04da6")]
+layout_mode = 2
+
+[node name="Slot2" parent="VBox/SlotsMargin/Slots" unique_id=695966983 instance=ExtResource("2_04da6")]
+layout_mode = 2
+
+[node name="Slot3" parent="VBox/SlotsMargin/Slots" unique_id=1273058562 instance=ExtResource("2_04da6")]
+layout_mode = 2
+
+[node name="Slot4" parent="VBox/SlotsMargin/Slots" unique_id=2094149145 instance=ExtResource("2_04da6")]
+layout_mode = 2
+
+[node name="Slot5" parent="VBox/SlotsMargin/Slots" unique_id=1665612094 instance=ExtResource("2_04da6")]
+layout_mode = 2
+
+[node name="Slot6" parent="VBox/SlotsMargin/Slots" unique_id=1630498773 instance=ExtResource("2_04da6")]
+layout_mode = 2
+
+[node name="Bottom" type="HBoxContainer" parent="VBox" unique_id=2081844948]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Reroll" type="Button" parent="VBox/Bottom" unique_id=1117838385]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Reroll (2g)"
+
+[node name="BuyXP" type="Button" parent="VBox/Bottom" unique_id=1296771174]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Buy XP (4g → +4)"

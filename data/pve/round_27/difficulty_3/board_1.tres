@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_42bvh"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_esewc"]
+
+[sub_resource type="Resource" id="Resource_j42jq"]
+script = ExtResource("2_esewc")
+unit_id = "doom_archon"
+unit_level = 3
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_d66y2"]
+script = ExtResource("2_esewc")
+unit_id = "abyssal_warlord"
+unit_level = 2
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_p1ull"]
+script = ExtResource("2_esewc")
+unit_id = "cinder_seraph"
+board_pos = Vector2i(4, 1)
+
+[sub_resource type="Resource" id="Resource_f7xtd"]
+script = ExtResource("2_esewc")
+unit_id = "soul_render"
+unit_level = 3
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_smcgf"]
+script = ExtResource("2_esewc")
+unit_id = "demon_lord"
+unit_level = 3
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_1caha"]
+script = ExtResource("2_esewc")
+unit_id = "hellforge_smith"
+unit_level = 3
+board_pos = Vector2i(1, 3)
+
+[resource]
+script = ExtResource("1_42bvh")
+round = 27
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_j42jq"), SubResource("Resource_d66y2"), SubResource("Resource_p1ull"), SubResource("Resource_f7xtd"), SubResource("Resource_smcgf"), SubResource("Resource_1caha")])

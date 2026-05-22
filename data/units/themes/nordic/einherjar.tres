@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_vstnx"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_cyloa"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_3slbw"]
+
+[sub_resource type="Resource" id="Resource_18lfn"]
+script = ExtResource("2_cyloa")
+value = 2
+stat = "shield"
+
+[resource]
+script = ExtResource("3_3slbw")
+unit_id = "einherjar"
+display_name = "Einherjar"
+role = 0
+max_hp = 360
+action_cooldown_ticks = 100
+base_threat = 8
+keywords = Array[int]([7])
+keyword_values = {
+7: 22
+}
+ally_target_mode = 7
+themes = PackedStringArray("Nordic")
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_18lfn")])

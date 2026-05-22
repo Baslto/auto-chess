@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_y835d"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_jywia"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_dpw0u"]
+
+[sub_resource type="Resource" id="Resource_de7oq"]
+script = ExtResource("2_jywia")
+target = 3
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("3_dpw0u")
+unit_id = "stonks_man"
+display_name = "Stonks-Man"
+rarity = 2
+role = 3
+cost = 3
+max_hp = 320
+attack_range = 3
+action_cooldown_ticks = 100
+keywords = Array[int]([6, 7])
+keyword_values = {
+6: 30.0,
+7: 15
+}
+themes = PackedStringArray("Memes")
+passive_trigger = 21
+passive_effects = Array[Resource]([SubResource("Resource_de7oq")])

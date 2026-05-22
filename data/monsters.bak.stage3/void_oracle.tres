@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_vo_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_vo_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_vo_ud"]
+
+[sub_resource type="Resource" id="Resource_vo_passive"]
+script = ExtResource("1_vo_aed")
+effect = 1
+target = 5
+target_param = 3
+value = 4
+keyword = 2
+
+[sub_resource type="Resource" id="Resource_vo_active_dmg"]
+script = ExtResource("1_vo_aed")
+effect = 1
+target = 3
+value = 220
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_vo_active_stun"]
+script = ExtResource("1_vo_aed")
+effect = 1
+target = 3
+value = 18
+keyword = 3
+
+[resource]
+script = ExtResource("3_vo_ud")
+unit_id = "void_oracle"
+display_name = "Void Oracle"
+rarity = -1
+role = 2
+cost = 0
+max_hp = 740
+attack_range = 4
+base_threat = 9
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 165,
+4: 18
+}
+target_mode = 2
+active_effects = Array[Resource]([SubResource("Resource_vo_active_dmg"), SubResource("Resource_vo_active_stun")])
+mana_cost = 80
+passive_trigger = 9
+passive_trigger_param = 5.0
+passive_effects = Array[Resource]([SubResource("Resource_vo_passive")])

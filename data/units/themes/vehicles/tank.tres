@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_m42cj"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_iio4i"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_jw2uy"]
+
+[sub_resource type="Resource" id="Resource_eg34w"]
+script = ExtResource("2_iio4i")
+value = 3
+stat = "shield"
+
+[resource]
+script = ExtResource("3_jw2uy")
+unit_id = "tank"
+display_name = "Tank"
+rarity = 3
+role = 0
+cost = 4
+max_hp = 720
+attack_range = 2
+action_cooldown_ticks = 140
+base_threat = 11
+keywords = Array[int]([7, 0])
+keyword_values = {
+0: 38,
+7: 35
+}
+ally_target_mode = 7
+themes = PackedStringArray("Fahrzeuge")
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_eg34w")])

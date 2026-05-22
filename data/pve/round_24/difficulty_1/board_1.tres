@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_mnk4w"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_0bx3m"]
+
+[sub_resource type="Resource" id="Resource_5wv4e"]
+script = ExtResource("2_0bx3m")
+unit_id = "doom_archon"
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_l54as"]
+script = ExtResource("2_0bx3m")
+unit_id = "soul_render"
+unit_level = 2
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_wxava"]
+script = ExtResource("2_0bx3m")
+unit_id = "demon_lord"
+unit_level = 2
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_jur3j"]
+script = ExtResource("2_0bx3m")
+unit_id = "hellforge_smith"
+unit_level = 3
+board_pos = Vector2i(5, 3)
+
+[resource]
+script = ExtResource("1_mnk4w")
+round = 24
+units = Array[Resource]([SubResource("Resource_5wv4e"), SubResource("Resource_l54as"), SubResource("Resource_wxava"), SubResource("Resource_jur3j")])

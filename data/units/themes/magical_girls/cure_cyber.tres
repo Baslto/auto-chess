@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_n5dh2"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_thvgx"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_0bxfi"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_w0iue"]
+
+[sub_resource type="Resource" id="Resource_y4blw"]
+script = ExtResource("1_n5dh2")
+value = 15
+stat = "shield"
+condition_self_hp_pct_below = 50
+
+[sub_resource type="Resource" id="Resource_nuj5g"]
+script = ExtResource("1_n5dh2")
+value = 1
+stat = "action_targets"
+condition_self_hp_pct_below = 50
+
+[sub_resource type="Resource" id="Resource_klqnd"]
+script = ExtResource("2_thvgx")
+trigger = 3
+effects = Array[Resource]([SubResource("Resource_y4blw"), SubResource("Resource_nuj5g")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_4okr4"]
+script = ExtResource("1_n5dh2")
+value = 1
+stat = "shield"
+
+[resource]
+script = ExtResource("4_w0iue")
+unit_id = "cure_cyber"
+display_name = "Cure Cyber"
+rarity = 3
+role = 0
+cost = 4
+max_hp = 500
+attack_range = 2
+action_cooldown_ticks = 80
+base_threat = 9
+keywords = Array[int]([7, 6])
+keyword_values = {
+6: 20.0,
+7: 25
+}
+themes = PackedStringArray("MagicalGirls", "Roboter")
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_4okr4")])
+extra_passives = Array[Resource]([SubResource("Resource_klqnd")])

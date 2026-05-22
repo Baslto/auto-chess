@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_uao08"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_o8ot3"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_562dq"]
+
+[sub_resource type="Resource" id="Resource_5n7dt"]
+script = ExtResource("2_o8ot3")
+value = 1
+stat = "burn"
+
+[resource]
+script = ExtResource("3_562dq")
+unit_id = "inferno_1"
+display_name = "INFERNO-1"
+rarity = 1
+role = 2
+cost = 2
+max_hp = 260
+attack_range = 3
+action_cooldown_ticks = 80
+keywords = Array[int]([1])
+keyword_values = {
+1: 4
+}
+themes = PackedStringArray("Roboter")
+passive_trigger = 17
+passive_effects = Array[Resource]([SubResource("Resource_5n7dt")])

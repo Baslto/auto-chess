@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_ac_passive"]
+script = ExtResource("1_aed")
+effect = 0
+target = 0
+value = 20
+stat = "damage"
+stat_is_percent = true
+
+[sub_resource type="Resource" id="Resource_ac_active"]
+script = ExtResource("1_aed")
+effect = 1
+target = 5
+target_param = 3
+value = 220
+keyword = 0
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "autocannon"
+display_name = "Autocannon"
+rarity = -1
+role = 2
+cost = 0
+max_hp = 870
+attack_range = 4
+action_cooldown_ticks = 13
+base_threat = 10
+keywords = Array[int]([0, 7])
+keyword_values = {
+0: 185,
+7: 40
+}
+target_mode = 2
+themes = PackedStringArray("constructs")
+active_effects = Array[Resource]([SubResource("Resource_ac_active")])
+mana_cost = 90
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_ac_passive")])

@@ -1,0 +1,60 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_ep_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_ep_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ep_ud"]
+
+[sub_resource type="Resource" id="Resource_ep_passive_heal"]
+script = ExtResource("1_ep_aed")
+effect = 1
+target = 1
+value = 120
+keyword = 5
+
+[sub_resource type="Resource" id="Resource_ep_passive_poison"]
+script = ExtResource("1_ep_aed")
+effect = 1
+target = 2
+value = 5
+keyword = 2
+
+[sub_resource type="Resource" id="Resource_ep_active_heal"]
+script = ExtResource("1_ep_aed")
+effect = 1
+target = 1
+value = 80
+keyword = 5
+
+[sub_resource type="Resource" id="Resource_ep_active_shield"]
+script = ExtResource("1_ep_aed")
+effect = 1
+target = 1
+value = 100
+keyword = 7
+
+[sub_resource type="Resource" id="Resource_ep_active_stun"]
+script = ExtResource("1_ep_aed")
+effect = 1
+target = 2
+value = 10
+keyword = 3
+
+[resource]
+script = ExtResource("3_ep_ud")
+unit_id = "eldritch_priest"
+display_name = "Eldritch Priest"
+rarity = -1
+role = 3
+cost = 0
+max_hp = 880
+attack_range = 2
+base_threat = 8
+keywords = Array[int]([5, 7])
+keyword_values = {
+5: 80,
+7: 70
+}
+active_effects = Array[Resource]([SubResource("Resource_ep_active_heal"), SubResource("Resource_ep_active_shield"), SubResource("Resource_ep_active_stun")])
+mana_cost = 100
+passive_trigger = 7
+passive_effects = Array[Resource]([SubResource("Resource_ep_passive_heal"), SubResource("Resource_ep_passive_poison")])

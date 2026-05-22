@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_o0dvb"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_fodow"]
+
+[sub_resource type="Resource" id="Resource_1ikex"]
+script = ExtResource("2_fodow")
+unit_id = "primal_titan"
+unit_level = 3
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_gk4pc"]
+script = ExtResource("2_fodow")
+unit_id = "forest_warden"
+unit_level = 3
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_jjowq"]
+script = ExtResource("2_fodow")
+unit_id = "bone_devourer"
+unit_level = 3
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_a7vi5"]
+script = ExtResource("2_fodow")
+unit_id = "pack_alpha"
+unit_level = 3
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_cyx7q"]
+script = ExtResource("2_fodow")
+unit_id = "direhorn"
+unit_level = 3
+board_pos = Vector2i(1, 3)
+
+[resource]
+script = ExtResource("1_o0dvb")
+round = 27
+difficulty = 2
+units = Array[Resource]([SubResource("Resource_1ikex"), SubResource("Resource_gk4pc"), SubResource("Resource_jjowq"), SubResource("Resource_a7vi5"), SubResource("Resource_cyx7q")])

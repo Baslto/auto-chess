@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://dg5rhjw2tjkfh"]
+
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="1_u0t63"]
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="2_s1d5v"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_gyoee"]
+
+[sub_resource type="Resource" id="Resource_tko30"]
+script = ExtResource("2_s1d5v")
+effect = 1
+target = 5
+target_param = 2
+value = 4
+keyword = 1
+
+[resource]
+script = ExtResource("3_gyoee")
+unit_id = "flamesoul"
+display_name = "Flamesoul"
+rarity = -1
+cost = 0
+max_hp = 350
+base_threat = 7
+keywords = Array[int]([1, 0])
+keyword_values = {
+0: 58,
+1: 3
+}
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_tko30")])

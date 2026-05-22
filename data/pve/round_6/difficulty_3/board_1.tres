@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_17fq8"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_gxuan"]
+
+[sub_resource type="Resource" id="Resource_s785o"]
+script = ExtResource("2_gxuan")
+unit_id = "hellforge_smith"
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_ds4pr"]
+script = ExtResource("2_gxuan")
+unit_id = "ember_witch"
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_tp8i4"]
+script = ExtResource("2_gxuan")
+unit_id = "brimstone_hound"
+unit_level = 2
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_1bjh8"]
+script = ExtResource("2_gxuan")
+unit_id = "blood_cultist"
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_jucx8"]
+script = ExtResource("2_gxuan")
+unit_id = "imp_brand"
+unit_level = 2
+board_pos = Vector2i(4, 3)
+
+[resource]
+script = ExtResource("1_17fq8")
+round = 6
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_s785o"), SubResource("Resource_ds4pr"), SubResource("Resource_tp8i4"), SubResource("Resource_1bjh8"), SubResource("Resource_jucx8")])

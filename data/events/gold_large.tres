@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_858au"]
+
+[resource]
+script = ExtResource("1_858au")
+event_id = "gold_large"
+event_type = 1
+display_name = "Goldsack"
+description = "+10 Gold sofort."
+weight = 80
+min_level = 4
+filter_pool = PackedStringArray()
+payload = {
+"gold": 10
+}

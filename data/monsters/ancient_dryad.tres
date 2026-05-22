@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_ad_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 1
+value = 60
+keyword = 5
+condition_ally_theme = "fey-wild"
+
+[sub_resource type="Resource" id="Resource_ad_active_heal"]
+script = ExtResource("1_aed")
+effect = 1
+target = 1
+value = 80
+keyword = 5
+
+[sub_resource type="Resource" id="Resource_ad_active_slow"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 15
+keyword = 4
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "ancient_dryad"
+display_name = "Ancient Dryad"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 770
+action_cooldown_ticks = 17
+base_threat = 11
+keywords = Array[int]([0, 5])
+keyword_values = {
+0: 95,
+5: 40
+}
+themes = PackedStringArray("fey-wild", "fey")
+active_effects = Array[Resource]([SubResource("Resource_ad_active_heal"), SubResource("Resource_ad_active_slow")])
+mana_cost = 80
+passive_trigger = 7
+passive_effects = Array[Resource]([SubResource("Resource_ad_passive")])

@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_f1bds"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_fnfxk"]
+
+[sub_resource type="Resource" id="Resource_eh5wr"]
+script = ExtResource("2_fnfxk")
+unit_id = "ironhide_boar"
+unit_level = 2
+board_pos = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_d7qf5"]
+script = ExtResource("2_fnfxk")
+unit_id = "flamesoul"
+unit_level = 2
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_p5k31"]
+script = ExtResource("2_fnfxk")
+unit_id = "ancient_treant"
+unit_level = 2
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_keahb"]
+script = ExtResource("2_fnfxk")
+unit_id = "shadow_stalker"
+board_pos = Vector2i(5, 2)
+
+[resource]
+script = ExtResource("1_f1bds")
+round = 9
+units = Array[Resource]([SubResource("Resource_eh5wr"), SubResource("Resource_d7qf5"), SubResource("Resource_p5k31"), SubResource("Resource_keahb")])

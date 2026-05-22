@@ -1,0 +1,67 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/board/bench_controller_v2.gd" id="1_ctrl"]
+[ext_resource type="Script" path="res://scripts/board/bench_slot_v2.gd" id="2_slot"]
+
+[sub_resource type="StyleBoxFlat" id="SB_bench"]
+bg_color = Color(0.05, 0.04, 0.03, 0.88)
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.55, 0.45, 0.25, 0.55)
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxFlat" id="SB_slot"]
+bg_color = Color(0.18, 0.15, 0.12, 0.4)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.55, 0.5, 0.45, 0.4)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="BenchV2" type="PanelContainer"]
+theme_override_styles/panel = SubResource("SB_bench")
+script = ExtResource("1_ctrl")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Slot0" type="PanelContainer" parent="VBox"]
+custom_minimum_size = Vector2(136, 144)
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_slot")
+script = ExtResource("2_slot")
+
+[node name="Slot1" type="PanelContainer" parent="VBox"]
+custom_minimum_size = Vector2(136, 144)
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_slot")
+script = ExtResource("2_slot")
+
+[node name="Slot2" type="PanelContainer" parent="VBox"]
+custom_minimum_size = Vector2(136, 144)
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_slot")
+script = ExtResource("2_slot")
+
+[node name="Slot3" type="PanelContainer" parent="VBox"]
+custom_minimum_size = Vector2(136, 144)
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_slot")
+script = ExtResource("2_slot")
+
+[node name="Slot4" type="PanelContainer" parent="VBox"]
+custom_minimum_size = Vector2(136, 144)
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_slot")
+script = ExtResource("2_slot")

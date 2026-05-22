@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_i5xtn"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_plgdv"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_2pmvy"]
+
+[sub_resource type="Resource" id="Resource_d35m0"]
+script = ExtResource("2_plgdv")
+value = 2
+stat = "shield"
+
+[resource]
+script = ExtResource("3_2pmvy")
+unit_id = "bumper_car"
+display_name = "Bumper-Car"
+role = 0
+max_hp = 320
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([3, 7])
+keyword_values = {
+3: 10.0,
+7: 12
+}
+ally_target_mode = 7
+themes = PackedStringArray("Fahrzeuge")
+passive_trigger = 20
+passive_effects = Array[Resource]([SubResource("Resource_d35m0")])

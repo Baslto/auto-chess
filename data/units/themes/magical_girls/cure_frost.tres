@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_0fjdv"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_7gjfv"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_k4b2i"]
+
+[sub_resource type="Resource" id="Resource_iewge"]
+script = ExtResource("2_7gjfv")
+value = 2
+stat = "healing"
+
+[resource]
+script = ExtResource("3_k4b2i")
+unit_id = "cure_frost"
+display_name = "Cure Frost"
+rarity = 1
+role = 3
+cost = 2
+max_hp = 260
+attack_range = 3
+action_cooldown_ticks = 80
+keywords = Array[int]([5])
+keyword_values = {
+5: 28
+}
+themes = PackedStringArray("MagicalGirls")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_iewge")])

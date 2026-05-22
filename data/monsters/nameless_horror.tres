@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_nh_passive_buff"]
+script = ExtResource("1_aed")
+effect = 0
+target = 0
+value = 25
+stat = "damage"
+stat_is_percent = true
+
+[sub_resource type="Resource" id="Resource_nh_passive_poison"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 4
+keyword = 2
+
+[sub_resource type="Resource" id="Resource_nh_active_dmg"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 370
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_nh_active_slow"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 25
+keyword = 4
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "nameless_horror"
+display_name = "Nameless Horror"
+rarity = -1
+role = 2
+cost = 0
+max_hp = 1320
+attack_range = 4
+action_cooldown_ticks = 12
+base_threat = 13
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 285,
+2: 4
+}
+target_mode = 2
+themes = PackedStringArray("eldritch")
+active_effects = Array[Resource]([SubResource("Resource_nh_active_dmg"), SubResource("Resource_nh_active_slow")])
+mana_cost = 120
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_nh_passive_buff"), SubResource("Resource_nh_passive_poison")])

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_ew55e"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_dr524"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_v3agr"]
+
+[sub_resource type="Resource" id="Resource_efvbq"]
+script = ExtResource("2_dr524")
+value = 2
+stat = "damage"
+
+[resource]
+script = ExtResource("3_v3agr")
+unit_id = "baer"
+display_name = "Bär"
+rarity = 2
+role = 0
+cost = 3
+max_hp = 420
+action_cooldown_ticks = 100
+base_threat = 8
+keywords = Array[int]([0, 7])
+keyword_values = {
+0: 26,
+7: 16
+}
+ally_target_mode = 7
+themes = PackedStringArray("Tiere")
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_efvbq")])

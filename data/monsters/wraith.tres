@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_wr_passive"]
+script = ExtResource("1_aed")
+effect = 0
+target = 0
+value = 10
+stat = "damage"
+stat_is_percent = true
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "wraith"
+display_name = "Wraith"
+rarity = -1
+role = 4
+cost = 0
+max_hp = 305
+action_cooldown_ticks = 15
+base_threat = 6
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 82,
+2: 2
+}
+target_mode = 2
+themes = PackedStringArray("undead")
+passive_trigger = 7
+passive_effects = Array[Resource]([SubResource("Resource_wr_passive")])

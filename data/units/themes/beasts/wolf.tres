@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_do8qu"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_fdlvu"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_4lw4u"]
+
+[sub_resource type="Resource" id="Resource_i26tq"]
+script = ExtResource("2_fdlvu")
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("3_4lw4u")
+unit_id = "wolf"
+display_name = "Wolf"
+role = 4
+max_hp = 240
+action_cooldown_ticks = 50
+keywords = Array[int]([0, 6])
+keyword_values = {
+0: 14,
+6: 10.0
+}
+themes = PackedStringArray("Tiere", "Nordic")
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_i26tq")])

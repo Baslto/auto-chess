@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_dw_passive_heal"]
+script = ExtResource("1_aed")
+effect = 1
+target = 0
+value = 100
+keyword = 5
+
+[sub_resource type="Resource" id="Resource_dw_passive_buff"]
+script = ExtResource("1_aed")
+effect = 0
+target = 0
+value = 15
+stat = "damage"
+stat_is_percent = true
+
+[sub_resource type="Resource" id="Resource_dw_active_dmg"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 250
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_dw_active_poison"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 7
+keyword = 2
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "death_warden"
+display_name = "Death Warden"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 1850
+action_cooldown_ticks = 15
+base_threat = 14
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 195,
+2: 5
+}
+themes = PackedStringArray("undead")
+active_effects = Array[Resource]([SubResource("Resource_dw_active_dmg"), SubResource("Resource_dw_active_poison")])
+mana_cost = 120
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_dw_passive_heal"), SubResource("Resource_dw_passive_buff")])

@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_nt_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_nt_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_nt_ud"]
+
+[sub_resource type="Resource" id="Resource_nt_passive"]
+script = ExtResource("1_nt_aed")
+effect = 1
+target = 5
+target_param = 2
+value = 100
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_nt_active_dmg"]
+script = ExtResource("1_nt_aed")
+effect = 1
+target = 3
+value = 280
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_nt_active_poison"]
+script = ExtResource("1_nt_aed")
+effect = 1
+target = 3
+value = 8
+keyword = 2
+
+[resource]
+script = ExtResource("3_nt_ud")
+unit_id = "night_terror"
+display_name = "Night Terror"
+rarity = -1
+role = 4
+cost = 0
+max_hp = 780
+base_threat = 9
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 195,
+2: 5
+}
+target_mode = 2
+active_effects = Array[Resource]([SubResource("Resource_nt_active_dmg"), SubResource("Resource_nt_active_poison")])
+mana_cost = 70
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_nt_passive")])

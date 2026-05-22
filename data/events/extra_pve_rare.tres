@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_xuq5g"]
+
+[resource]
+script = ExtResource("1_xuq5g")
+event_id = "extra_pve_rare"
+event_type = 3
+display_name = "Vorhut-Trupp"
+description = "Rare-Gefecht. Sieg: +3 Gold / +2 XP."
+weight = 60
+min_level = 5
+filter_pool = PackedStringArray()
+payload = {
+"difficulty": 3,
+"reward_gold": 3,
+"reward_xp": 2
+}

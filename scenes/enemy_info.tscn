@@ -1,0 +1,95 @@
+[gd_scene load_steps=4 format=3 uid="uid://b0gq1wjo38giu"]
+
+[ext_resource type="Script" path="res://scripts/ui/enemy_info.gd" id="2_script"]
+
+[sub_resource type="StyleBoxFlat" id="SB_panel"]
+bg_color = Color(0.15, 0.05, 0.05, 0.9)
+border_width_left = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.9, 0.4, 0.4, 0.6)
+
+[sub_resource type="StyleBoxFlat" id="SB_xp_bg"]
+bg_color = Color(0.18, 0.15, 0.12, 0.7)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[node name="EnemyInfo" type="PanelContainer"]
+clip_contents = true
+custom_minimum_size = Vector2(300, 0)
+theme_override_styles/panel = SubResource("SB_panel")
+script = ExtResource("2_script")
+
+[node name="HBox" type="HBoxContainer" parent="." unique_id=1793254519]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="InfoMargin" type="MarginContainer" parent="HBox" unique_id=406751224]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="Info" type="VBoxContainer" parent="HBox/InfoMargin" unique_id=1973786313]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="NameRow" type="HBoxContainer" parent="HBox/InfoMargin/Info" unique_id=1307437722]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Level" type="Label" parent="HBox/InfoMargin/Info/NameRow" unique_id=482950087]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Lv.?"
+
+[node name="Name" type="Label" parent="HBox/InfoMargin/Info/NameRow" unique_id=1510666894]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Gegner"
+horizontal_alignment = 2
+clip_text = true
+
+[node name="PrestigeRow" type="HBoxContainer" parent="HBox/InfoMargin/Info" unique_id=694656274]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Prestige" type="Label" parent="HBox/InfoMargin/Info/PrestigeRow" unique_id=1310895427]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.9, 0.85, 0.7, 1)
+theme_override_font_sizes/font_size = 18
+text = "8 / 15"
+horizontal_alignment = 2
+
+[node name="PrestigeIcon" type="Label" parent="HBox/InfoMargin/Info/PrestigeRow" unique_id=477818002]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 0.75, 0.4, 1)
+theme_override_font_sizes/font_size = 18
+text = "★"
+
+[node name="Avatar" type="TextureRect" parent="HBox" unique_id=241521245]
+custom_minimum_size = Vector2(86, 86)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Placeholder" type="Label" parent="HBox/Avatar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.92, 0.65, 0.5, 1)
+theme_override_font_sizes/font_size = 36
+text = "?"
+horizontal_alignment = 1
+vertical_alignment = 1

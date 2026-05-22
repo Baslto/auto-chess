@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_iuynx"]
+
+[resource]
+script = ExtResource("1_iuynx")
+event_id = "shop_theme"
+display_name = "Theme-Shop"
+description = "Alle 6 Slots stammen aus einem gemeinsamen Theme."
+min_level = 3
+filter_mode = 2
+filter_pool = PackedStringArray()

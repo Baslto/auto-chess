@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_eicvd"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_wh5ak"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_1dlyo"]
+
+[sub_resource type="Resource" id="Resource_2c40p"]
+script = ExtResource("2_wh5ak")
+target = 3
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("3_1dlyo")
+unit_id = "boost_3"
+display_name = "BOOST-3"
+role = 3
+max_hp = 220
+attack_range = 3
+action_cooldown_ticks = 80
+base_threat = 5
+keywords = Array[int]([6, 7])
+keyword_values = {
+6: 30.0,
+7: 12
+}
+themes = PackedStringArray("Roboter")
+passive_trigger = 21
+passive_effects = Array[Resource]([SubResource("Resource_2c40p")])

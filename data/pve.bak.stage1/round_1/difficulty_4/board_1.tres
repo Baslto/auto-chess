@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_nnsif"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_g0mbi"]
+
+[sub_resource type="Resource" id="Resource_7y4vm"]
+script = ExtResource("2_g0mbi")
+unit_id = "stoneling"
+board_pos = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_443a3"]
+script = ExtResource("2_g0mbi")
+unit_id = "mudcrawler"
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_2wek0"]
+script = ExtResource("2_g0mbi")
+unit_id = "swarmspider"
+board_pos = Vector2i(5, 2)
+
+[sub_resource type="Resource" id="Resource_njcr8"]
+script = ExtResource("2_g0mbi")
+unit_id = "embersprite"
+board_pos = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_5clne"]
+script = ExtResource("2_g0mbi")
+unit_id = "boghealer"
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_nnsif")
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_7y4vm"), SubResource("Resource_443a3"), SubResource("Resource_2wek0"), SubResource("Resource_njcr8"), SubResource("Resource_5clne")])

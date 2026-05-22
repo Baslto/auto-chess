@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_jonvc"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_v1otg"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_s45ls"]
+
+[sub_resource type="Resource" id="Resource_erke2"]
+script = ExtResource("2_v1otg")
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("3_s45ls")
+unit_id = "npc"
+display_name = "NPC"
+max_hp = 280
+action_cooldown_ticks = 80
+keywords = Array[int]([0])
+keyword_values = {
+0: 16
+}
+themes = PackedStringArray("Memes")
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_erke2")])

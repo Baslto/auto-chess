@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_hgin2"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_skdlm"]
+
+[sub_resource type="Resource" id="Resource_eyows"]
+script = ExtResource("2_skdlm")
+unit_id = "primal_titan"
+unit_level = 3
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_5531a"]
+script = ExtResource("2_skdlm")
+unit_id = "forest_warden"
+unit_level = 3
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_efy2l"]
+script = ExtResource("2_skdlm")
+unit_id = "bone_devourer"
+unit_level = 3
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_uphim"]
+script = ExtResource("2_skdlm")
+unit_id = "direhorn"
+unit_level = 3
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_ovv8a"]
+script = ExtResource("2_skdlm")
+unit_id = "pack_alpha"
+unit_level = 3
+board_pos = Vector2i(1, 3)
+
+[sub_resource type="Resource" id="Resource_wqlfp"]
+script = ExtResource("2_skdlm")
+unit_id = "venomfang_serpent"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_ltli4"]
+script = ExtResource("2_skdlm")
+unit_id = "alpha_wolf"
+unit_level = 3
+board_pos = Vector2i(0, 3)
+
+[resource]
+script = ExtResource("1_hgin2")
+round = 27
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_eyows"), SubResource("Resource_5531a"), SubResource("Resource_efy2l"), SubResource("Resource_uphim"), SubResource("Resource_ovv8a"), SubResource("Resource_wqlfp"), SubResource("Resource_ltli4")])

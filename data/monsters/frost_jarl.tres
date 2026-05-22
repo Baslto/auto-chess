@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_fj_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 3
+value = 10
+keyword = 4
+
+[sub_resource type="Resource" id="Resource_fj_active"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 15
+keyword = 4
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "frost_jarl"
+display_name = "Frost Jarl"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 770
+action_cooldown_ticks = 17
+base_threat = 11
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 92,
+4: 15
+}
+themes = PackedStringArray("nordic-frost", "nordic")
+active_effects = Array[Resource]([SubResource("Resource_fj_active")])
+mana_cost = 80
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_fj_passive")])

@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_r5h1q"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_7f8hp"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_45e4p"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_n521n"]
+
+[sub_resource type="Resource" id="Resource_e01gp"]
+script = ExtResource("1_r5h1q")
+value = 15
+stat = "healing"
+
+[sub_resource type="Resource" id="Resource_lt1ux"]
+script = ExtResource("1_r5h1q")
+value = 1
+stat = "action_targets"
+
+[sub_resource type="Resource" id="Resource_b36xf"]
+script = ExtResource("2_7f8hp")
+trigger = 7
+effects = Array[Resource]([SubResource("Resource_e01gp"), SubResource("Resource_lt1ux")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_i2rmj"]
+script = ExtResource("1_r5h1q")
+value = 1
+stat = "healing"
+
+[sub_resource type="Resource" id="Resource_yib8v"]
+script = ExtResource("1_r5h1q")
+value = 6
+stat = "haste"
+
+[resource]
+script = ExtResource("4_n521n")
+unit_id = "cure_returner"
+display_name = "Cure Returner"
+rarity = 1
+role = 3
+cost = 2
+max_hp = 240
+attack_range = 3
+action_cooldown_ticks = 100
+keywords = Array[int]([5, 6])
+keyword_values = {
+5: 22,
+6: 30.0
+}
+themes = PackedStringArray("KoreanMurimReturner", "MagicalGirls")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_i2rmj"), SubResource("Resource_yib8v")])
+extra_passives = Array[Resource]([SubResource("Resource_b36xf")])

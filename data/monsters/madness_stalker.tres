@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_ms_passive"]
+script = ExtResource("1_aed")
+effect = 0
+target = 0
+value = 15
+stat = "damage"
+stat_is_percent = true
+
+[sub_resource type="Resource" id="Resource_ms_active"]
+script = ExtResource("1_aed")
+effect = 1
+target = 3
+value = 180
+keyword = 0
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "madness_stalker"
+display_name = "Madness Stalker"
+rarity = -1
+role = 4
+cost = 0
+max_hp = 590
+action_cooldown_ticks = 12
+base_threat = 9
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 142,
+2: 3
+}
+target_mode = 2
+themes = PackedStringArray("eldritch")
+active_effects = Array[Resource]([SubResource("Resource_ms_active")])
+mana_cost = 70
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_ms_passive")])

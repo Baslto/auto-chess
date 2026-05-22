@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PveRewardData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_reward_data.gd" id="1_lrcnd"]
+
+[resource]
+script = ExtResource("1_lrcnd")
+difficulty = 3
+gold = 6
+player_xp = 6
+min_level = 4

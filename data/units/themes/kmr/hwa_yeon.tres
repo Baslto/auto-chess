@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_kmuvx"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_3ky8j"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_re2ld"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_8j2ur"]
+
+[sub_resource type="Resource" id="Resource_bjoc1"]
+script = ExtResource("1_kmuvx")
+value = 1
+stat = "burn"
+condition_self_counter = "dot_stacks_applied_count"
+condition_self_counter_min = 10
+
+[sub_resource type="Resource" id="Resource_107ji"]
+script = ExtResource("1_kmuvx")
+value = 1
+stat = "poison"
+condition_self_counter = "dot_stacks_applied_count"
+condition_self_counter_min = 10
+
+[sub_resource type="Resource" id="Resource_lm22o"]
+script = ExtResource("2_3ky8j")
+trigger = 17
+effects = Array[Resource]([SubResource("Resource_bjoc1"), SubResource("Resource_107ji")])
+once_per_fight = true
+
+[resource]
+script = ExtResource("4_8j2ur")
+unit_id = "hwa_yeon"
+display_name = "Hwa-Yeon"
+rarity = 1
+role = 2
+cost = 2
+max_hp = 230
+attack_range = 3
+action_cooldown_ticks = 100
+base_threat = 7
+keywords = Array[int]([1, 2])
+keyword_values = {
+1: 2,
+2: 1
+}
+themes = PackedStringArray("KoreanMurimReturner")
+extra_passives = Array[Resource]([SubResource("Resource_lm22o")])

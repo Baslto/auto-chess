@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_nq3jm"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="2_6dcln"]
+
+[resource]
+script = ExtResource("2_6dcln")
+unit_id = "plagerat"
+display_name = "Plagerat"
+rarity = -1
+cost = 0
+max_hp = 178
+base_threat = 5
+keywords = Array[int]([2, 0])
+keyword_values = {
+0: 24,
+2: 1
+}

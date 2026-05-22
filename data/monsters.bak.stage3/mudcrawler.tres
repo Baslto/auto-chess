@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_kotmy"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="2_ntflr"]
+
+[resource]
+script = ExtResource("2_ntflr")
+unit_id = "mudcrawler"
+display_name = "Mudcrawler"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 230
+base_threat = 7
+keywords = Array[int]([0])
+keyword_values = {
+0: 22
+}

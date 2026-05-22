@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_il_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_il_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_il_ud"]
+
+[sub_resource type="Resource" id="Resource_il_passive"]
+script = ExtResource("1_il_aed")
+effect = 1
+target = 5
+target_param = 2
+value = 4
+keyword = 1
+condition_ctx_keyword = 1
+condition_ctx_value_min = 5
+
+[sub_resource type="Resource" id="Resource_il_active_burn"]
+script = ExtResource("1_il_aed")
+effect = 1
+target = 2
+value = 10
+keyword = 1
+
+[sub_resource type="Resource" id="Resource_il_active_buff"]
+script = ExtResource("1_il_aed")
+effect = 0
+target = 0
+value = 30
+stat = "damage"
+stat_is_percent = true
+
+[resource]
+script = ExtResource("3_il_ud")
+unit_id = "inferno_lord"
+display_name = "Inferno Lord"
+rarity = -1
+role = 1
+cost = 0
+max_hp = 860
+base_threat = 11
+keywords = Array[int]([1, 0])
+keyword_values = {
+0: 140,
+1: 7
+}
+active_effects = Array[Resource]([SubResource("Resource_il_active_burn"), SubResource("Resource_il_active_buff")])
+mana_cost = 90
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_il_passive")])

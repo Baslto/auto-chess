@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://bodik0xv34qgi"]
+
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="1_vden3"]
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="2_os3cg"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_ry24c"]
+
+[sub_resource type="Resource" id="Resource_1qs4n"]
+script = ExtResource("1_vden3")
+effect = 1
+target = 2
+value = 8
+keyword = 1
+
+[sub_resource type="Resource" id="Resource_h5vip"]
+script = ExtResource("1_vden3")
+effect = 1
+target = 3
+value = 4
+keyword = 1
+
+[resource]
+script = ExtResource("3_ry24c")
+unit_id = "magma_titan"
+display_name = "Magma Titan"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 680
+base_threat = 11
+keywords = Array[int]([0, 1])
+keyword_values = {
+0: 82,
+1: 4
+}
+active_effects = Array[Resource]([SubResource("Resource_1qs4n")])
+mana_cost = 80
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_h5vip")])

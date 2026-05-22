@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_hs_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 3
+value = 3
+keyword = 1
+
+[sub_resource type="Resource" id="Resource_hs_active"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 5
+keyword = 1
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "hellforge_smith"
+display_name = "Hellforge Smith"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 760
+action_cooldown_ticks = 17
+base_threat = 11
+keywords = Array[int]([0, 1])
+keyword_values = {
+0: 95,
+1: 4
+}
+themes = PackedStringArray("demonic")
+active_effects = Array[Resource]([SubResource("Resource_hs_active")])
+mana_cost = 75
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_hs_passive")])

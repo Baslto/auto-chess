@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://dv1ot3h6avtxw"]
+
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="1_bvcpf"]
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="2_0r56b"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_jdhpf"]
+
+[sub_resource type="Resource" id="Resource_ngiws"]
+script = ExtResource("1_bvcpf")
+effect = 1
+target = 5
+target_param = 3
+value = 20
+keyword = 3
+
+[sub_resource type="Resource" id="Resource_oax2j"]
+script = ExtResource("1_bvcpf")
+effect = 1
+target = 2
+value = 15
+keyword = 4
+
+[sub_resource type="Resource" id="Resource_vxrp0"]
+script = ExtResource("1_bvcpf")
+value = 30
+stat = "damage"
+stat_is_percent = true
+
+[resource]
+script = ExtResource("3_jdhpf")
+unit_id = "shadow_archon"
+display_name = "Shadow Archon"
+rarity = -1
+role = 4
+cost = 0
+max_hp = 560
+base_threat = 7
+keywords = Array[int]([0, 3])
+keyword_values = {
+0: 138,
+3: 12
+}
+target_mode = 1
+active_effects = Array[Resource]([SubResource("Resource_ngiws"), SubResource("Resource_oax2j")])
+mana_cost = 80
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_vxrp0")])

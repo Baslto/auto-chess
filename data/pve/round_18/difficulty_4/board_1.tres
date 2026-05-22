@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_fckjs"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_3pwlw"]
+
+[sub_resource type="Resource" id="Resource_7kvjp"]
+script = ExtResource("2_3pwlw")
+unit_id = "doom_archon"
+unit_level = 2
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_7vwrj"]
+script = ExtResource("2_3pwlw")
+unit_id = "abyssal_warlord"
+unit_level = 2
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_os3a6"]
+script = ExtResource("2_3pwlw")
+unit_id = "soul_render"
+unit_level = 2
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_qk5ct"]
+script = ExtResource("2_3pwlw")
+unit_id = "demon_lord"
+unit_level = 2
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_j8cx6"]
+script = ExtResource("2_3pwlw")
+unit_id = "ember_witch"
+unit_level = 3
+board_pos = Vector2i(1, 3)
+
+[resource]
+script = ExtResource("1_fckjs")
+round = 18
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_7kvjp"), SubResource("Resource_7vwrj"), SubResource("Resource_os3a6"), SubResource("Resource_qk5ct"), SubResource("Resource_j8cx6")])

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://brcv7rh87dnay"]
+
+[ext_resource type="Script" path="res://scripts/board/tile_view.gd" id="1_wprxu"]
+
+[node name="GridTile" type="PanelContainer" unique_id=1867446470]
+clip_contents = true
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_wprxu")

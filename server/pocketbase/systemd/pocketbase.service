@@ -1,0 +1,35 @@
+[Unit]
+Description=Auto-Chess PocketBase
+After=network.target
+
+[Service]
+Type=simple
+User=pocketbase
+Group=pocketbase
+WorkingDirectory=/opt/pocketbase
+ExecStart=/opt/pocketbase/pocketbase serve \
+    --http=127.0.0.1:8090 \
+    --dir=/var/lib/pocketbase/pb_data \
+    --migrationsDir=/var/lib/pocketbase/pb_migrations \
+    --hooksDir=/var/lib/pocketbase/pb_hooks
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=4096
+
+# Härtung
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ReadWritePaths=/var/lib/pocketbase
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictNamespaces=true
+RestrictRealtime=true
+LockPersonality=true
+MemoryDenyWriteExecute=false
+
+[Install]
+WantedBy=multi-user.target

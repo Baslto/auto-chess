@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_e7xmc"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_o8rl3"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_mkr1b"]
+
+[sub_resource type="Resource" id="Resource_xlkdu"]
+script = ExtResource("2_o8rl3")
+value = 5
+stat = "slow"
+
+[resource]
+script = ExtResource("3_mkr1b")
+unit_id = "cryo_x"
+display_name = "CRYO-X"
+rarity = 1
+role = 2
+cost = 2
+max_hp = 260
+attack_range = 2
+action_cooldown_ticks = 80
+keywords = Array[int]([4])
+keyword_values = {
+4: 30.0
+}
+themes = PackedStringArray("Roboter")
+passive_trigger = 19
+passive_effects = Array[Resource]([SubResource("Resource_xlkdu")])

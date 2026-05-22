@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_2a480"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_86gbr"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_g30r8"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_124f7"]
+
+[sub_resource type="Resource" id="Resource_xu8m5"]
+script = ExtResource("1_2a480")
+target = 14
+target_param = 1
+value = 3
+stat = "damage"
+is_run_permanent = true
+
+[sub_resource type="Resource" id="Resource_7tynk"]
+script = ExtResource("2_86gbr")
+trigger = 8
+effects = Array[Resource]([SubResource("Resource_xu8m5")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_0l0s0"]
+script = ExtResource("1_2a480")
+value = 5
+stat = "damage"
+
+[resource]
+script = ExtResource("4_124f7")
+unit_id = "shadow_soldier"
+display_name = "Shadow Soldier"
+max_hp = 280
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([0])
+keyword_values = {
+0: 18
+}
+themes = PackedStringArray("KoreanMurimReturner")
+passive_trigger = 29
+passive_effects = Array[Resource]([SubResource("Resource_0l0s0")])
+extra_passives = Array[Resource]([SubResource("Resource_7tynk")])

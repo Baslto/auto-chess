@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_06ve3"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_kkknx"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_xh5ky"]
+
+[sub_resource type="Resource" id="Resource_qyhm2"]
+script = ExtResource("2_kkknx")
+value = 1
+stat = "poison"
+
+[resource]
+script = ExtResource("3_xh5ky")
+unit_id = "mei_niang"
+display_name = "Mei Niang"
+rarity = 2
+role = 2
+cost = 3
+max_hp = 280
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([2])
+keyword_values = {
+2: 4
+}
+themes = PackedStringArray("Piraten")
+passive_trigger = 18
+passive_effects = Array[Resource]([SubResource("Resource_qyhm2")])

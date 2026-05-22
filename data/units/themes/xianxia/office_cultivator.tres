@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_0s4d6"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_oinmo"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_aron3"]
+
+[sub_resource type="Resource" id="Resource_6ue4e"]
+script = ExtResource("2_oinmo")
+value = 2
+stat = "shield"
+
+[resource]
+script = ExtResource("3_aron3")
+unit_id = "office_cultivator"
+display_name = "Office-Cultivator"
+rarity = 1
+role = 3
+cost = 2
+max_hp = 320
+attack_range = 3
+action_cooldown_ticks = 120
+base_threat = 5
+keywords = Array[int]([7])
+keyword_values = {
+7: 22
+}
+themes = PackedStringArray("Xianxia", "Memes")
+passive_trigger = 9
+passive_trigger_param = 1.0
+passive_effects = Array[Resource]([SubResource("Resource_6ue4e")])

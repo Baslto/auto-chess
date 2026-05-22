@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_7kj72"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_e7qt7"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_vriup"]
+
+[sub_resource type="Resource" id="Resource_gmubp"]
+script = ExtResource("2_e7qt7")
+value = 2
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_rgww2"]
+script = ExtResource("2_e7qt7")
+value = 1
+stat = "crit_chance"
+
+[resource]
+script = ExtResource("3_vriup")
+unit_id = "kitsune"
+display_name = "Kitsune"
+rarity = 3
+role = 4
+cost = 4
+max_hp = 320
+attack_range = 2
+action_cooldown_ticks = 60
+base_threat = 8
+keywords = Array[int]([4, 0])
+keyword_values = {
+0: 35,
+4: 20.0
+}
+themes = PackedStringArray("Yokai")
+crit_chance = 25
+crit_damage_pct = 220
+passive_trigger = 11
+passive_effects = Array[Resource]([SubResource("Resource_gmubp"), SubResource("Resource_rgww2")])

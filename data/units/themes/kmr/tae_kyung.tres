@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_3sqgj"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_fp3a5"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_j5q8u"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_denym"]
+
+[sub_resource type="Resource" id="Resource_3tryi"]
+script = ExtResource("1_3sqgj")
+value = 2
+stat = "poison"
+
+[sub_resource type="Resource" id="Resource_7qjs3"]
+script = ExtResource("2_fp3a5")
+trigger = 6
+effects = Array[Resource]([SubResource("Resource_3tryi")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_mm1o3"]
+script = ExtResource("1_3sqgj")
+value = 1
+stat = "poison"
+
+[resource]
+script = ExtResource("4_denym")
+unit_id = "tae_kyung"
+display_name = "Tae-Kyung"
+rarity = 1
+role = 2
+cost = 2
+max_hp = 230
+attack_range = 3
+action_cooldown_ticks = 100
+keywords = Array[int]([2])
+keyword_values = {
+2: 2
+}
+themes = PackedStringArray("KoreanMurimReturner")
+passive_trigger = 18
+passive_effects = Array[Resource]([SubResource("Resource_mm1o3")])
+extra_passives = Array[Resource]([SubResource("Resource_7qjs3")])

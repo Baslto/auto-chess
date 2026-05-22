@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_fe_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 10
+keyword = 4
+
+[sub_resource type="Resource" id="Resource_fe_active_dmg"]
+script = ExtResource("1_aed")
+effect = 1
+target = 5
+target_param = 3
+value = 160
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_fe_active_slow"]
+script = ExtResource("1_aed")
+effect = 1
+target = 5
+target_param = 3
+value = 15
+keyword = 4
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "frost_elemental"
+display_name = "Frost Elemental"
+rarity = -1
+role = 2
+cost = 0
+max_hp = 575
+attack_range = 3
+action_cooldown_ticks = 14
+base_threat = 8
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 130,
+4: 15
+}
+target_mode = 2
+themes = PackedStringArray("elemental")
+active_effects = Array[Resource]([SubResource("Resource_fe_active_dmg"), SubResource("Resource_fe_active_slow")])
+mana_cost = 80
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_fe_passive")])

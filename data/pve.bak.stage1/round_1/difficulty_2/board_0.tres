@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_bdfye"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_bayqp"]
+
+[sub_resource type="Resource" id="Resource_qtrbe"]
+script = ExtResource("2_bayqp")
+unit_id = "mudcrawler"
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_t8xx3"]
+script = ExtResource("2_bayqp")
+unit_id = "wolfpup"
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_rhupw"]
+script = ExtResource("2_bayqp")
+unit_id = "boghealer"
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_bdfye")
+difficulty = 2
+units = Array[Resource]([SubResource("Resource_qtrbe"), SubResource("Resource_t8xx3"), SubResource("Resource_rhupw")])

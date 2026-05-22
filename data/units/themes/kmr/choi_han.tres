@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_fryni"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_qpr87"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_mtil6"]
+
+[sub_resource type="Resource" id="Resource_n4x0w"]
+script = ExtResource("2_qpr87")
+value = 20
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_hfdw3"]
+script = ExtResource("2_qpr87")
+value = 15
+stat = "shield"
+
+[resource]
+script = ExtResource("3_mtil6")
+unit_id = "choi_han"
+display_name = "Choi Han"
+rarity = 4
+role = 0
+cost = 5
+max_hp = 720
+action_cooldown_ticks = 100
+base_threat = 10
+keywords = Array[int]([0, 7])
+keyword_values = {
+0: 55,
+7: 30
+}
+ally_target_mode = 7
+themes = PackedStringArray("KoreanMurimReturner")
+crit_chance = 15
+crit_damage_pct = 250
+mana_cost = 90
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_n4x0w"), SubResource("Resource_hfdw3")])
+passive_once_per_fight = true

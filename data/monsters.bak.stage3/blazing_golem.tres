@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://c85s0psshcvtd"]
+
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="1_oambe"]
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="2_p27c7"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_o3bol"]
+
+[sub_resource type="Resource" id="Resource_xv747"]
+script = ExtResource("2_p27c7")
+effect = 1
+target = 3
+value = 8
+keyword = 3
+condition_keyword = 1
+condition_value_min = 3
+
+[resource]
+script = ExtResource("3_o3bol")
+unit_id = "blazing_golem"
+display_name = "Blazing Golem"
+rarity = -1
+cost = 0
+max_hp = 340
+base_threat = 7
+keywords = Array[int]([1, 3])
+keyword_values = {
+1: 4,
+3: 8
+}
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_xv747")])

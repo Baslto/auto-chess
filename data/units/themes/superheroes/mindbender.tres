@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_f4soh"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_iea6r"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_aeq1s"]
+
+[sub_resource type="Resource" id="Resource_uanft"]
+script = ExtResource("2_iea6r")
+value = 6
+stat = "stun"
+
+[resource]
+script = ExtResource("3_aeq1s")
+unit_id = "mindbender"
+display_name = "Mindbender"
+rarity = 3
+role = 2
+cost = 4
+max_hp = 380
+attack_range = 3
+action_cooldown_ticks = 100
+base_threat = 8
+keywords = Array[int]([3, 0])
+keyword_values = {
+0: 32,
+3: 30.0
+}
+themes = PackedStringArray("Superheroes")
+passive_trigger = 20
+passive_effects = Array[Resource]([SubResource("Resource_uanft")])

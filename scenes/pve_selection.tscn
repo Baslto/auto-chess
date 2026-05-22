@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://b448fxdd6xug8"]
+
+[ext_resource type="Script" uid="uid://ctsxt1jcn8o7p" path="res://scripts/pve/pve_controller.gd" id="1_odby2"]
+[ext_resource type="PackedScene" uid="uid://fvuuwyhxuxf7" path="res://scenes/pve_difficulty_card.tscn" id="2_dowua"]
+
+[node name="PveSelection" type="PanelContainer" unique_id=449307332]
+custom_minimum_size = Vector2(900, 320)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+script = ExtResource("1_odby2")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=1195746302]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="Top" type="HBoxContainer" parent="VBox" unique_id=834378445]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="VBox/Top" unique_id=1935512322]
+layout_mode = 2
+text = "Wähle Schwierigkeit"
+
+[node name="Spacer" type="Control" parent="VBox/Top" unique_id=1539254191]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Close" type="Button" parent="VBox/Top" unique_id=1566373957]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "✕"
+
+[node name="Cards" type="HBoxContainer" parent="VBox" unique_id=114079593]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="Card1" parent="VBox/Cards" unique_id=1472725463 instance=ExtResource("2_dowua")]
+layout_mode = 2
+
+[node name="Card2" parent="VBox/Cards" unique_id=1235549786 instance=ExtResource("2_dowua")]
+layout_mode = 2
+
+[node name="Card3" parent="VBox/Cards" unique_id=366886726 instance=ExtResource("2_dowua")]
+layout_mode = 2
+
+[node name="Card4" parent="VBox/Cards" unique_id=1369987420 instance=ExtResource("2_dowua")]
+layout_mode = 2

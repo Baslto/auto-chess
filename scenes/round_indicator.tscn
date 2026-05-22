@@ -1,0 +1,127 @@
+[gd_scene load_steps=2 format=3 uid="uid://dk2is6an1jqag"]
+
+[ext_resource type="Script" path="res://scripts/ui/round_indicator.gd" id="1_script"]
+
+[sub_resource type="StyleBoxFlat" id="SB_bg"]
+content_margin_left = 24.0
+content_margin_top = 6.0
+content_margin_right = 24.0
+content_margin_bottom = 10.0
+bg_color = Color(0.05, 0.04, 0.03, 0.88)
+border_width_bottom = 1
+border_color = Color(0.7, 0.7, 0.7, 0.5)
+
+[sub_resource type="StyleBoxFlat" id="SB_pve_past"]
+bg_color = Color(0.5, 0.45, 0.4, 0.55)
+
+[sub_resource type="StyleBoxFlat" id="SB_pvp_current"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="SB_pvp_future"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.55, 0.5, 0.45, 0.7)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="SB_pve_future"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.55, 0.5, 0.45, 0.7)
+
+[node name="RoundIndicator" type="PanelContainer" unique_id=1095930311]
+theme_override_styles/panel = SubResource("SB_bg")
+script = ExtResource("1_script")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=1213515566]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="HeaderRow" type="HBoxContainer" parent="VBox" unique_id=15338554]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="RoundLabel" type="Label" parent="VBox/HeaderRow" unique_id=437575453]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Runde 3"
+
+[node name="Divider" type="Label" parent="VBox/HeaderRow" unique_id=1501930761]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 0.4)
+theme_override_font_sizes/font_size = 16
+text = "·"
+
+[node name="Timer" type="Label" parent="VBox/HeaderRow" unique_id=1834541460]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "0:30"
+
+[node name="Dots" type="HBoxContainer" parent="VBox" unique_id=2086514318]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Dot0" type="PanelContainer" parent="VBox/Dots" unique_id=2091164584]
+custom_minimum_size = Vector2(11, 11)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_pve_past")
+
+[node name="Dot1" type="PanelContainer" parent="VBox/Dots" unique_id=70992661]
+custom_minimum_size = Vector2(11, 11)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_pve_past")
+
+[node name="Dot2" type="PanelContainer" parent="VBox/Dots" unique_id=1639185922]
+custom_minimum_size = Vector2(15, 15)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_pvp_current")
+
+[node name="Dot3" type="PanelContainer" parent="VBox/Dots" unique_id=33041089]
+custom_minimum_size = Vector2(11, 11)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_pvp_future")
+
+[node name="Dot4" type="PanelContainer" parent="VBox/Dots" unique_id=1515291454]
+custom_minimum_size = Vector2(11, 11)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_pvp_future")
+
+[node name="Dot5" type="PanelContainer" parent="VBox/Dots" unique_id=1826904704]
+custom_minimum_size = Vector2(11, 11)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_pve_future")
+
+[node name="Dot6" type="PanelContainer" parent="VBox/Dots" unique_id=1195778284]
+custom_minimum_size = Vector2(11, 11)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_pvp_future")
+
+[node name="Dot7" type="PanelContainer" parent="VBox/Dots" unique_id=1484903953]
+custom_minimum_size = Vector2(11, 11)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("SB_pvp_future")

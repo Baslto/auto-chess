@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_rw317"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_pk7y8"]
+
+[sub_resource type="Resource" id="Resource_2aeu2"]
+script = ExtResource("2_pk7y8")
+unit_id = "magma_titan"
+unit_level = 2
+board_pos = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_cl5pr"]
+script = ExtResource("2_pk7y8")
+unit_id = "cinder_dragon"
+unit_level = 2
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_xv3sd"]
+script = ExtResource("2_pk7y8")
+unit_id = "storm_drake"
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_5oysg"]
+script = ExtResource("2_pk7y8")
+unit_id = "elder_treant"
+unit_level = 2
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_cm6q5"]
+script = ExtResource("2_pk7y8")
+unit_id = "void_horror"
+board_pos = Vector2i(6, 2)
+
+[resource]
+script = ExtResource("1_rw317")
+round = 12
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_2aeu2"), SubResource("Resource_cl5pr"), SubResource("Resource_xv3sd"), SubResource("Resource_5oysg"), SubResource("Resource_cm6q5")])

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://dn4k3l3856h6f"]
+
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="1_enngm"]
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="2_j7v8n"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_jm8yc"]
+
+[sub_resource type="Resource" id="Resource_cgo3e"]
+script = ExtResource("2_j7v8n")
+effect = 1
+target = 3
+value = 1
+keyword = 2
+
+[resource]
+script = ExtResource("3_jm8yc")
+unit_id = "venomcoil"
+display_name = "Venomcoil"
+rarity = -1
+role = 2
+cost = 0
+max_hp = 290
+attack_range = 3
+keywords = Array[int]([2, 4])
+keyword_values = {
+2: 3,
+4: 10
+}
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_cgo3e")])

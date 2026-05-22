@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_aob8g"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_03t8n"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_rs8x3"]
+
+[sub_resource type="Resource" id="Resource_1sifp"]
+script = ExtResource("2_03t8n")
+value = 1
+stat = "burn"
+condition_self_counter = "action_count"
+condition_self_counter_min = 5
+
+[resource]
+script = ExtResource("3_rs8x3")
+unit_id = "fu_yan"
+display_name = "Fu Yan"
+role = 2
+max_hp = 220
+attack_range = 3
+action_cooldown_ticks = 80
+keywords = Array[int]([1])
+keyword_values = {
+1: 2
+}
+themes = PackedStringArray("Xianxia")
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_1sifp")])

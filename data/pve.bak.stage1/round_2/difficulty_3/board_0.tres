@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_r5j8t"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_wo34v"]
+
+[sub_resource type="Resource" id="Resource_1sf3q"]
+script = ExtResource("2_wo34v")
+unit_id = "thornbeast"
+unit_level = 2
+board_pos = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_ww86l"]
+script = ExtResource("2_wo34v")
+unit_id = "wolfpup"
+unit_level = 2
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_rscbe"]
+script = ExtResource("2_wo34v")
+unit_id = "swarmspider"
+unit_level = 2
+board_pos = Vector2i(5, 2)
+
+[sub_resource type="Resource" id="Resource_b1btb"]
+script = ExtResource("2_wo34v")
+unit_id = "embersprite"
+board_pos = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_gvjjr"]
+script = ExtResource("2_wo34v")
+unit_id = "boghealer"
+unit_level = 2
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_r5j8t")
+round = 2
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_1sf3q"), SubResource("Resource_ww86l"), SubResource("Resource_rscbe"), SubResource("Resource_b1btb"), SubResource("Resource_gvjjr")])

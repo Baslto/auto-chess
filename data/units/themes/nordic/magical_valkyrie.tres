@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_sa2e7"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_7v4nr"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_12se8"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_5tubn"]
+
+[sub_resource type="Resource" id="Resource_kidwj"]
+script = ExtResource("1_sa2e7")
+value = 15
+stat = "healing"
+
+[sub_resource type="Resource" id="Resource_ynhpp"]
+script = ExtResource("1_sa2e7")
+value = 12
+stat = "shield"
+
+[sub_resource type="Resource" id="Resource_xinqs"]
+script = ExtResource("1_sa2e7")
+value = 1
+stat = "action_targets"
+
+[sub_resource type="Resource" id="Resource_0nyh7"]
+script = ExtResource("2_7v4nr")
+trigger = 7
+effects = Array[Resource]([SubResource("Resource_kidwj"), SubResource("Resource_ynhpp"), SubResource("Resource_xinqs")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_qx8b0"]
+script = ExtResource("1_sa2e7")
+value = 1
+stat = "shield"
+
+[sub_resource type="Resource" id="Resource_tyse6"]
+script = ExtResource("1_sa2e7")
+value = 1
+stat = "healing"
+
+[resource]
+script = ExtResource("4_5tubn")
+unit_id = "magical_valkyrie"
+display_name = "Magical Valkyrie"
+rarity = 1
+role = 3
+cost = 2
+max_hp = 280
+attack_range = 3
+action_cooldown_ticks = 100
+keywords = Array[int]([5, 7])
+keyword_values = {
+5: 22,
+7: 18
+}
+themes = PackedStringArray("Nordic", "MagicalGirls")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_qx8b0"), SubResource("Resource_tyse6")])
+extra_passives = Array[Resource]([SubResource("Resource_0nyh7")])

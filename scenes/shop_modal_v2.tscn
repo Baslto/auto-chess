@@ -1,0 +1,356 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/shop_modal_v2.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/small_unit_card_v2.tscn" id="2_card"]
+
+[sub_resource type="StyleBoxFlat" id="SB_panel"]
+bg_color = Color(0.07, 0.06, 0.05, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85, 0.7, 0.25, 0.8)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.6)
+shadow_size = 12
+
+[sub_resource type="StyleBoxFlat" id="SB_btn_normal"]
+bg_color = Color(0.05, 0.04, 0.03, 0.92)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85, 0.7, 0.25, 0.7)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="SB_btn_hover"]
+bg_color = Color(0.5, 0.35, 0.05, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.88, 0.28, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="SB_xp_normal"]
+bg_color = Color(0.05, 0.04, 0.03, 0.92)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4, 0.7, 1, 0.7)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="SB_xp_hover"]
+bg_color = Color(0.08, 0.2, 0.4, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.55, 0.85, 1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="SB_price_bg"]
+bg_color = Color(0.05, 0.04, 0.03, 0.85)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.85, 0.7, 0.25, 0.5)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 8.0
+content_margin_top = 3.0
+content_margin_right = 8.0
+content_margin_bottom = 3.0
+
+[node name="ShopModalV2" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(820, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("SB_panel")
+
+[node name="Margin" type="MarginContainer" parent="CenterContainer/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer/Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Header" type="HBoxContainer" parent="CenterContainer/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.55, 1)
+theme_override_font_sizes/font_size = 22
+text = "Shop"
+
+[node name="Hint" type="Label" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.65, 0.55, 0.7)
+theme_override_font_sizes/font_size = 12
+text = "Tab oder Esc zum Schließen"
+
+[node name="Spacer" type="Control" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="GoldLabel" type="Label" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.2, 1)
+theme_override_font_sizes/font_size = 16
+text = "Gold:"
+
+[node name="Gold" type="Label" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.5, 1)
+theme_override_font_sizes/font_size = 16
+text = "50"
+
+[node name="Level" type="Label" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Lv.3"
+
+[node name="XpLabel" type="Label" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6, 0.85, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "XP:"
+
+[node name="Xp" type="Label" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "25 / 100"
+
+[node name="CloseButton" type="Button" parent="CenterContainer/Panel/Margin/VBox/Header"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+theme_override_font_sizes/font_size = 18
+text = "✕"
+flat = true
+
+[node name="Slots" type="HBoxContainer" parent="CenterContainer/Panel/Margin/VBox"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 12
+
+[node name="Slot0" type="VBoxContainer" parent="CenterContainer/Panel/Margin/VBox/Slots"]
+custom_minimum_size = Vector2(140, 170)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Card" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot0" instance=ExtResource("2_card")]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 2
+preview_rarity = 0
+
+[node name="Price" type="PanelContainer" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot0"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("SB_price_bg")
+
+[node name="Label" type="Label" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot0/Price"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gold: 1"
+
+[node name="Slot1" type="VBoxContainer" parent="CenterContainer/Panel/Margin/VBox/Slots"]
+custom_minimum_size = Vector2(140, 170)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Card" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot1" instance=ExtResource("2_card")]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 2
+preview_rarity = 0
+
+[node name="Price" type="PanelContainer" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot1"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("SB_price_bg")
+
+[node name="Label" type="Label" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot1/Price"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gold: 1"
+
+[node name="Slot2" type="VBoxContainer" parent="CenterContainer/Panel/Margin/VBox/Slots"]
+custom_minimum_size = Vector2(140, 170)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Card" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot2" instance=ExtResource("2_card")]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 2
+preview_rarity = 1
+
+[node name="Price" type="PanelContainer" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("SB_price_bg")
+
+[node name="Label" type="Label" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot2/Price"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gold: 2"
+
+[node name="Slot3" type="VBoxContainer" parent="CenterContainer/Panel/Margin/VBox/Slots"]
+custom_minimum_size = Vector2(140, 170)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Card" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot3" instance=ExtResource("2_card")]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 2
+preview_rarity = 2
+
+[node name="Price" type="PanelContainer" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot3"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("SB_price_bg")
+
+[node name="Label" type="Label" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot3/Price"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gold: 3"
+
+[node name="Slot4" type="VBoxContainer" parent="CenterContainer/Panel/Margin/VBox/Slots"]
+custom_minimum_size = Vector2(140, 170)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Card" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot4" instance=ExtResource("2_card")]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 2
+preview_rarity = 3
+
+[node name="Price" type="PanelContainer" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot4"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("SB_price_bg")
+
+[node name="Label" type="Label" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot4/Price"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gold: 4"
+
+[node name="Slot5" type="VBoxContainer" parent="CenterContainer/Panel/Margin/VBox/Slots"]
+custom_minimum_size = Vector2(140, 170)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Card" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot5" instance=ExtResource("2_card")]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 2
+preview_rarity = 4
+
+[node name="Price" type="PanelContainer" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot5"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("SB_price_bg")
+
+[node name="Label" type="Label" parent="CenterContainer/Panel/Margin/VBox/Slots/Slot5/Price"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.92, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Gold: 5"
+
+[node name="Footer" type="HBoxContainer" parent="CenterContainer/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Spacer" type="Control" parent="CenterContainer/Panel/Margin/VBox/Footer"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="BuyXpButton" type="Button" parent="CenterContainer/Panel/Margin/VBox/Footer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.7, 0.9, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("SB_xp_normal")
+theme_override_styles/hover = SubResource("SB_xp_hover")
+text = "XP kaufen  (4)"
+
+[node name="RerollButton" type="Button" parent="CenterContainer/Panel/Margin/VBox/Footer"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 0.93, 0.55, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 0.8, 1)
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("SB_btn_normal")
+theme_override_styles/hover = SubResource("SB_btn_hover")
+text = "Reroll  (2)"

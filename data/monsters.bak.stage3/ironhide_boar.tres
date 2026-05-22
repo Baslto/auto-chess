@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://crkhivhd27qa3"]
+
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="1_hk8vh"]
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="2_wl5vf"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_khrse"]
+
+[sub_resource type="Resource" id="Resource_8dukg"]
+script = ExtResource("2_wl5vf")
+effect = 1
+target = 3
+value = 5
+keyword = 3
+
+[resource]
+script = ExtResource("3_khrse")
+unit_id = "ironhide_boar"
+display_name = "Ironhide Boar"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 420
+base_threat = 9
+keywords = Array[int]([0, 3])
+keyword_values = {
+0: 45,
+3: 5
+}
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_8dukg")])

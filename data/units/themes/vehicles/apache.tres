@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_c2sxm"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_7nk28"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_w5fs4"]
+
+[sub_resource type="Resource" id="Resource_8386b"]
+script = ExtResource("2_7nk28")
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("3_w5fs4")
+unit_id = "apache"
+display_name = "Apache"
+rarity = 1
+role = 2
+cost = 2
+max_hp = 280
+attack_range = 3
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 18,
+4: 20.0
+}
+themes = PackedStringArray("Fahrzeuge")
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_8386b")])

@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_65rsl"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_16cnf"]
+
+[sub_resource type="Resource" id="Resource_hoqo6"]
+script = ExtResource("2_16cnf")
+unit_id = "primal_titan"
+unit_level = 2
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_cm0rn"]
+script = ExtResource("2_16cnf")
+unit_id = "forest_warden"
+unit_level = 2
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_i2fun"]
+script = ExtResource("2_16cnf")
+unit_id = "bone_devourer"
+unit_level = 2
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_de240"]
+script = ExtResource("2_16cnf")
+unit_id = "pack_alpha"
+unit_level = 3
+board_pos = Vector2i(5, 3)
+
+[resource]
+script = ExtResource("1_65rsl")
+round = 24
+units = Array[Resource]([SubResource("Resource_hoqo6"), SubResource("Resource_cm0rn"), SubResource("Resource_i2fun"), SubResource("Resource_de240")])

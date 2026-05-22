@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_h8bh7"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_6h44p"]
+
+[sub_resource type="Resource" id="Resource_3vqfj"]
+script = ExtResource("2_6h44p")
+unit_id = "imp_brand"
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_snykq"]
+script = ExtResource("2_6h44p")
+unit_id = "brimstone_hound"
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_hgt4o"]
+script = ExtResource("2_6h44p")
+unit_id = "ash_imp"
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_h8bh7")
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_3vqfj"), SubResource("Resource_snykq"), SubResource("Resource_hgt4o")])

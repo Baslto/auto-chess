@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_c11sp"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_wkega"]
+
+[sub_resource type="Resource" id="Resource_sptfu"]
+script = ExtResource("2_wkega")
+unit_id = "magma_titan"
+unit_level = 3
+board_pos = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_resgs"]
+script = ExtResource("2_wkega")
+unit_id = "cinder_dragon"
+unit_level = 2
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_ldmbm"]
+script = ExtResource("2_wkega")
+unit_id = "storm_drake"
+unit_level = 2
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_1nx8w"]
+script = ExtResource("2_wkega")
+unit_id = "elder_treant"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_dwlrm"]
+script = ExtResource("2_wkega")
+unit_id = "shadow_archon"
+board_pos = Vector2i(6, 2)
+
+[resource]
+script = ExtResource("1_c11sp")
+round = 15
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_sptfu"), SubResource("Resource_resgs"), SubResource("Resource_ldmbm"), SubResource("Resource_1nx8w"), SubResource("Resource_dwlrm")])

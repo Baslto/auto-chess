@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_yc6kw"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_hs2dh"]
+
+[sub_resource type="Resource" id="Resource_scad7"]
+script = ExtResource("2_hs2dh")
+unit_id = "stone_colossus"
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_y6ac2"]
+script = ExtResource("2_hs2dh")
+unit_id = "venomcoil"
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_jxuln"]
+script = ExtResource("2_hs2dh")
+unit_id = "swarmspider"
+unit_level = 3
+board_pos = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_1mxsl"]
+script = ExtResource("2_hs2dh")
+unit_id = "boghealer"
+unit_level = 2
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_yc6kw")
+round = 6
+difficulty = 2
+units = Array[Resource]([SubResource("Resource_scad7"), SubResource("Resource_y6ac2"), SubResource("Resource_jxuln"), SubResource("Resource_1mxsl")])

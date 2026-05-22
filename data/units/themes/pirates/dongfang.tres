@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_2nv8b"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_leoyr"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_c1s4f"]
+
+[sub_resource type="Resource" id="Resource_4j48q"]
+script = ExtResource("2_leoyr")
+value = 2
+stat = "damage"
+
+[resource]
+script = ExtResource("3_c1s4f")
+unit_id = "dongfang"
+display_name = "Dongfang"
+rarity = 3
+cost = 4
+max_hp = 480
+action_cooldown_ticks = 80
+base_threat = 9
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 42,
+2: 3
+}
+themes = PackedStringArray("Piraten")
+crit_chance = 20
+crit_damage_pct = 220
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_4j48q")])

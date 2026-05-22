@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_q4ws0"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_384m3"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_br32p"]
+
+[sub_resource type="Resource" id="Resource_15jhc"]
+script = ExtResource("2_384m3")
+value = 2
+stat = "damage"
+
+[resource]
+script = ExtResource("3_br32p")
+unit_id = "drachen_bus"
+display_name = "Drachen-Bus"
+rarity = 4
+cost = 5
+max_hp = 720
+attack_range = 2
+action_cooldown_ticks = 160
+base_threat = 11
+keywords = Array[int]([0, 1])
+keyword_values = {
+0: 60,
+1: 4
+}
+themes = PackedStringArray("Fahrzeuge", "Xianxia")
+crit_chance = 15
+mana_cost = 100
+passive_trigger = 17
+passive_effects = Array[Resource]([SubResource("Resource_15jhc")])

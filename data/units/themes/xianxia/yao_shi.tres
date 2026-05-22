@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_j73sq"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_dicm6"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_h4b8u"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_n8br3"]
+
+[sub_resource type="Resource" id="Resource_t2k6a"]
+script = ExtResource("1_j73sq")
+target = 1
+value = 1
+stat = "poison"
+condition_keyword = 2
+condition_value_min = 1
+is_run_permanent = true
+
+[sub_resource type="Resource" id="Resource_trr2i"]
+script = ExtResource("2_dicm6")
+trigger = 30
+effects = Array[Resource]([SubResource("Resource_t2k6a")])
+
+[sub_resource type="Resource" id="Resource_07ayo"]
+script = ExtResource("1_j73sq")
+value = 1
+stat = "healing"
+
+[resource]
+script = ExtResource("4_n8br3")
+unit_id = "yao_shi"
+display_name = "Yao Shi"
+rarity = 2
+role = 3
+cost = 3
+max_hp = 320
+attack_range = 3
+action_cooldown_ticks = 100
+keywords = Array[int]([5, 2])
+keyword_values = {
+2: 2,
+5: 24
+}
+themes = PackedStringArray("Xianxia")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_07ayo")])
+extra_passives = Array[Resource]([SubResource("Resource_trr2i")])

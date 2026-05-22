@@ -1,0 +1,36 @@
+# Auto-Chess PocketBase — TLS-Reverse-Proxy
+#
+# Caddy holt automatisch ein Let's-Encrypt-Zertifikat für die Domain,
+# erneuert es periodisch und proxied alle Requests an PocketBase auf
+# localhost:8090.
+#
+# Vorab: 'auto-chess.de' durch echte Domain ersetzen.
+
+# www → apex redirect (TLS-Zertifikat holt Caddy automatisch mit)
+www.auto-chess.de {
+    redir https://auto-chess.de{uri} permanent
+}
+
+auto-chess.de {
+    # Reverse-Proxy zu PocketBase (bindet nur an localhost, deshalb sicher)
+    reverse_proxy localhost:8090
+
+    # Standard-Header — entfernt Server-Banner, setzt Strict-Transport-Security
+    header {
+        Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+        X-Content-Type-Options    "nosniff"
+        X-Frame-Options           "DENY"
+        Referrer-Policy           "strict-origin-when-cross-origin"
+        # Caddy gibt sich nicht zu erkennen
+        -Server
+    }
+
+    # Zugriffs-Log nach /var/log/caddy/access.log (rotiert automatisch)
+    log {
+        output file /var/log/caddy/access.log {
+            roll_size  10mb
+            roll_keep  5
+        }
+        format json
+    }
+}

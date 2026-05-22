@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_32xfy"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_n6hu1"]
+
+[sub_resource type="Resource" id="Resource_5bs4w"]
+script = ExtResource("2_n6hu1")
+unit_id = "thornbeast"
+board_pos = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_iqwrh"]
+script = ExtResource("2_n6hu1")
+unit_id = "wolfpup"
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_b7jpb"]
+script = ExtResource("2_n6hu1")
+unit_id = "embersprite"
+board_pos = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_4cw4c"]
+script = ExtResource("2_n6hu1")
+unit_id = "plagerat"
+board_pos = Vector2i(5, 2)
+
+[sub_resource type="Resource" id="Resource_2m8b1"]
+script = ExtResource("2_n6hu1")
+unit_id = "boghealer"
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_32xfy")
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_5bs4w"), SubResource("Resource_iqwrh"), SubResource("Resource_b7jpb"), SubResource("Resource_4cw4c"), SubResource("Resource_2m8b1")])

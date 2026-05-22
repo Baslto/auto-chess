@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_0dett"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_cobfm"]
+
+[sub_resource type="Resource" id="Resource_xgwrl"]
+script = ExtResource("2_cobfm")
+unit_id = "pack_alpha"
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_wmnyf"]
+script = ExtResource("2_cobfm")
+unit_id = "alpha_wolf"
+unit_level = 2
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_tfvb7"]
+script = ExtResource("2_cobfm")
+unit_id = "spike_boar"
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_4u8rk"]
+script = ExtResource("2_cobfm")
+unit_id = "venomfang_serpent"
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_juxkg"]
+script = ExtResource("2_cobfm")
+unit_id = "carrion_crow"
+unit_level = 2
+board_pos = Vector2i(2, 1)
+
+[resource]
+script = ExtResource("1_0dett")
+round = 6
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_xgwrl"), SubResource("Resource_wmnyf"), SubResource("Resource_tfvb7"), SubResource("Resource_4u8rk"), SubResource("Resource_juxkg")])

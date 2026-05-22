@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_g0xax"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_7is3w"]
+
+[sub_resource type="Resource" id="Resource_ndr3k"]
+script = ExtResource("2_7is3w")
+unit_id = "dire_wolf"
+board_pos = Vector2i(3, 3)
+
+[resource]
+script = ExtResource("1_g0xax")
+units = Array[Resource]([SubResource("Resource_ndr3k")])

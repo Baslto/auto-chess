@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_huqce"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_b3e2j"]
+
+[sub_resource type="Resource" id="Resource_way1c"]
+script = ExtResource("2_b3e2j")
+unit_id = "primal_titan"
+unit_level = 2
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_1xpqg"]
+script = ExtResource("2_b3e2j")
+unit_id = "forest_warden"
+unit_level = 2
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_t8bw8"]
+script = ExtResource("2_b3e2j")
+unit_id = "bone_devourer"
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_jk4jv"]
+script = ExtResource("2_b3e2j")
+unit_id = "direhorn"
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_cw0tb"]
+script = ExtResource("2_b3e2j")
+unit_id = "pack_alpha"
+unit_level = 2
+board_pos = Vector2i(1, 3)
+
+[sub_resource type="Resource" id="Resource_1jqo4"]
+script = ExtResource("2_b3e2j")
+unit_id = "alpha_wolf"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_huqce")
+round = 12
+difficulty = 5
+units = Array[Resource]([SubResource("Resource_way1c"), SubResource("Resource_1xpqg"), SubResource("Resource_t8bw8"), SubResource("Resource_jk4jv"), SubResource("Resource_cw0tb"), SubResource("Resource_1jqo4")])

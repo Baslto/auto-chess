@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_k2uud"]
+
+[resource]
+script = ExtResource("1_k2uud")
+event_id = "shop_keyword"
+display_name = "Keyword-Shop"
+description = "Alle 6 Slots tragen ein gemeinsames Keyword (DAMAGE / SHIELD / …)."
+weight = 120
+min_level = 2
+filter_mode = 1
+filter_pool = PackedStringArray()

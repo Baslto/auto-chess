@@ -1,0 +1,166 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/main_menu_v2.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/bg/main-menu-bg.png" id="2_bg"]
+[ext_resource type="PackedScene" path="res://scenes/login_register_modal_v2.tscn" id="3_login"]
+[ext_resource type="Script" path="res://scripts/ui/login_register_modal_v2.gd" id="4_dga3p"]
+
+[sub_resource type="StyleBoxFlat" id="SB_menu_btn_normal"]
+content_margin_left = 28.0
+content_margin_top = 14.0
+content_margin_right = 28.0
+content_margin_bottom = 14.0
+bg_color = Color(0.05, 0.04, 0.03, 0.92)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.85, 0.7, 0.25, 0.7)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="SB_menu_btn_hover"]
+content_margin_left = 28.0
+content_margin_top = 14.0
+content_margin_right = 28.0
+content_margin_bottom = 14.0
+bg_color = Color(0.5, 0.35, 0.05, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.88, 0.28, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="MainMenuV2" type="Control" unique_id=1226868308]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1248316155]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="." unique_id=2138436431]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.35)
+
+[node name="CenterColumn" type="CenterContainer" parent="." unique_id=59900911]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Stack" type="VBoxContainer" parent="CenterColumn" unique_id=1078808775]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Title" type="Label" parent="CenterColumn/Stack" unique_id=129927376]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+theme_override_colors/font_color = Color(1, 0.93, 0.55, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 6
+text = "AUTO-CHESS"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="CenterColumn/Stack" unique_id=1040370250]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.9, 0.85, 0.7, 0.85)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.8)
+theme_override_constants/outline_size = 3
+text = "v-preAlpha --- Work in progress"
+horizontal_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="CenterColumn/Stack" unique_id=1672039361]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ContinueButton" type="Button" parent="CenterColumn/Stack/Buttons" unique_id=481881778]
+visible = false
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("SB_menu_btn_normal")
+theme_override_styles/hover = SubResource("SB_menu_btn_hover")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Run fortsetzen"
+
+[node name="PlayButton" type="Button" parent="CenterColumn/Stack/Buttons" unique_id=69936230]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("SB_menu_btn_normal")
+theme_override_styles/hover = SubResource("SB_menu_btn_hover")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Spielen"
+
+[node name="ProfileButton" type="Button" parent="CenterColumn/Stack/Buttons" unique_id=1030819788]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("SB_menu_btn_normal")
+theme_override_styles/hover = SubResource("SB_menu_btn_hover")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Profil"
+
+[node name="SettingsButton" type="Button" parent="CenterColumn/Stack/Buttons" unique_id=1623892679]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("SB_menu_btn_normal")
+theme_override_styles/hover = SubResource("SB_menu_btn_hover")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Einstellungen"
+
+[node name="LogoutButton" type="Button" parent="CenterColumn/Stack/Buttons" unique_id=1211067158]
+visible = false
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("SB_menu_btn_normal")
+theme_override_styles/hover = SubResource("SB_menu_btn_hover")
+theme_override_colors/font_color = Color(1, 1, 1, 0.85)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Logout"
+
+[node name="LoginRegisterModal" type="Control" parent="." unique_id=101848226 instance=ExtResource("3_login")]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_dga3p")

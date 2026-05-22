@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://e215b52liryt"]
+
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="1_3cd18"]
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="2_w8seo"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_dtvwv"]
+
+[sub_resource type="Resource" id="Resource_xpajv"]
+script = ExtResource("1_3cd18")
+effect = 1
+target = 1
+value = 80
+keyword = 7
+
+[sub_resource type="Resource" id="Resource_rls86"]
+script = ExtResource("1_3cd18")
+effect = 1
+target = 2
+value = 15
+keyword = 4
+
+[sub_resource type="Resource" id="Resource_kddon"]
+script = ExtResource("1_3cd18")
+effect = 1
+value = 40
+keyword = 7
+
+[resource]
+script = ExtResource("3_dtvwv")
+unit_id = "iron_sentinel"
+display_name = "Iron Sentinel"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 720
+base_threat = 11
+keywords = Array[int]([0, 7])
+keyword_values = {
+0: 78,
+7: 40
+}
+active_effects = Array[Resource]([SubResource("Resource_xpajv"), SubResource("Resource_rls86")])
+mana_cost = 70
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_kddon")])

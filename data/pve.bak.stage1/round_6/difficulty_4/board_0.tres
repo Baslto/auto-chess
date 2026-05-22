@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_ar5sr"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_4llfx"]
+
+[sub_resource type="Resource" id="Resource_fc2e0"]
+script = ExtResource("2_4llfx")
+unit_id = "stone_colossus"
+unit_level = 2
+board_pos = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_cexi4"]
+script = ExtResource("2_4llfx")
+unit_id = "blazing_golem"
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_bmcyl"]
+script = ExtResource("2_4llfx")
+unit_id = "venomcoil"
+unit_level = 2
+board_pos = Vector2i(5, 2)
+
+[sub_resource type="Resource" id="Resource_tvai6"]
+script = ExtResource("2_4llfx")
+unit_id = "plague_wraith"
+board_pos = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_n5r2b"]
+script = ExtResource("2_4llfx")
+unit_id = "ancient_treant"
+unit_level = 2
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_ar5sr")
+round = 6
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_fc2e0"), SubResource("Resource_cexi4"), SubResource("Resource_bmcyl"), SubResource("Resource_tvai6"), SubResource("Resource_n5r2b")])

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_5jjmu"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_y5fp8"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_0ytbj"]
+
+[sub_resource type="Resource" id="Resource_3xrdp"]
+script = ExtResource("2_y5fp8")
+value = 2
+stat = "damage"
+
+[resource]
+script = ExtResource("3_0ytbj")
+unit_id = "berserker"
+display_name = "Berserker"
+rarity = 1
+role = 4
+cost = 2
+max_hp = 250
+action_cooldown_ticks = 60
+base_threat = 7
+keywords = Array[int]([0, 3])
+keyword_values = {
+0: 18,
+3: 10.0
+}
+themes = PackedStringArray("Nordic")
+crit_chance = 20
+crit_damage_pct = 220
+passive_trigger = 11
+passive_effects = Array[Resource]([SubResource("Resource_3xrdp")])

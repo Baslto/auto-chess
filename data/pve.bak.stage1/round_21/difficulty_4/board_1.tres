@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_brd"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_gst"]
+
+[sub_resource type="Resource" id="Resource_u1"]
+script = ExtResource("2_gst")
+unit_id = "iron_sentinel"
+unit_level = 3
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_u2"]
+script = ExtResource("2_gst")
+unit_id = "world_render"
+unit_level = 2
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_u3"]
+script = ExtResource("2_gst")
+unit_id = "night_terror"
+unit_level = 2
+board_pos = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_u4"]
+script = ExtResource("2_gst")
+unit_id = "eldritch_priest"
+unit_level = 2
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_u5"]
+script = ExtResource("2_gst")
+unit_id = "void_oracle"
+unit_level = 2
+board_pos = Vector2i(5, 0)
+
+[sub_resource type="Resource" id="Resource_u6"]
+script = ExtResource("2_gst")
+unit_id = "inferno_lord"
+unit_level = 1
+board_pos = Vector2i(6, 2)
+
+[resource]
+script = ExtResource("1_brd")
+round = 21
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_u1"), SubResource("Resource_u2"), SubResource("Resource_u3"), SubResource("Resource_u4"), SubResource("Resource_u5"), SubResource("Resource_u6")])

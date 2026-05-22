@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_qekfg"]
+
+[resource]
+script = ExtResource("1_qekfg")
+event_id = "gold_interest_doubler"
+event_type = 1
+display_name = "Zinsen-Verdoppler"
+description = "Verdoppelt die Zinsen in dieser Pre-Runde. One-shot pro Run."
+weight = 50
+min_level = 6
+max_per_run = 1
+filter_pool = PackedStringArray()
+payload = {
+"interest_mult": 2.0,
+"this_round": true
+}

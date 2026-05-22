@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_4x18l"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_hlysj"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_anfp4"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_cknb7"]
+
+[sub_resource type="Resource" id="Resource_rbfkt"]
+script = ExtResource("1_4x18l")
+effect = 1
+keyword = 5
+condition_self_hp_pct_below = 20
+value_from_caster_stat = "max_hp"
+value_scale_percent = 50
+
+[sub_resource type="Resource" id="Resource_otgwf"]
+script = ExtResource("1_4x18l")
+value = 2
+stat = "burn"
+condition_self_hp_pct_below = 20
+
+[sub_resource type="Resource" id="Resource_wnf0b"]
+script = ExtResource("2_hlysj")
+trigger = 3
+effects = Array[Resource]([SubResource("Resource_rbfkt"), SubResource("Resource_otgwf")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_kes2r"]
+script = ExtResource("1_4x18l")
+value = 1
+stat = "burn"
+
+[resource]
+script = ExtResource("4_cknb7")
+unit_id = "fenghuang"
+display_name = "Fenghuang"
+rarity = 2
+role = 2
+cost = 3
+max_hp = 400
+attack_range = 3
+action_cooldown_ticks = 120
+base_threat = 7
+keywords = Array[int]([1])
+keyword_values = {
+1: 5
+}
+themes = PackedStringArray("Xianxia")
+passive_trigger = 17
+passive_effects = Array[Resource]([SubResource("Resource_kes2r")])
+extra_passives = Array[Resource]([SubResource("Resource_wnf0b")])

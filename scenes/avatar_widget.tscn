@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dy50oq6kkaagw"]
+
+[ext_resource type="Script" path="res://scripts/ui/avatar_widget.gd" id="1_script"]
+
+[node name="AvatarWidget" type="PanelContainer"]
+custom_minimum_size = Vector2(88, 88)
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="Initial" type="Label" parent="."]
+layout_mode = 2
+mouse_filter = 2
+text = "?"
+horizontal_alignment = 1
+vertical_alignment = 1

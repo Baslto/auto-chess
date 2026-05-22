@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_ujivm"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_3jdns"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_j2roe"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_dkvqm"]
+
+[sub_resource type="Resource" id="Resource_myqfv"]
+script = ExtResource("1_ujivm")
+value = 18
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_fgaii"]
+script = ExtResource("1_ujivm")
+value = 12
+stat = "shield"
+
+[sub_resource type="Resource" id="Resource_28i3j"]
+script = ExtResource("2_3jdns")
+trigger = 7
+effects = Array[Resource]([SubResource("Resource_myqfv"), SubResource("Resource_fgaii")])
+once_per_fight = true
+
+[resource]
+script = ExtResource("4_dkvqm")
+unit_id = "han_bin"
+display_name = "Han-Bin"
+rarity = 2
+role = 0
+cost = 3
+max_hp = 480
+action_cooldown_ticks = 120
+base_threat = 9
+keywords = Array[int]([0, 7])
+keyword_values = {
+0: 24,
+7: 18
+}
+ally_target_mode = 7
+themes = PackedStringArray("KoreanMurimReturner")
+extra_passives = Array[Resource]([SubResource("Resource_28i3j")])

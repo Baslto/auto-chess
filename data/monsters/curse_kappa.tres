@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_ck_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 3
+value = 1
+keyword = 2
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "curse_kappa"
+display_name = "Curse Kappa"
+rarity = -1
+role = 3
+cost = 0
+max_hp = 380
+attack_range = 2
+action_cooldown_ticks = 18
+base_threat = 5
+keywords = Array[int]([2, 4])
+keyword_values = {
+2: 3,
+4: 10
+}
+themes = PackedStringArray("yokai-spirits", "yokai")
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_ck_passive")])

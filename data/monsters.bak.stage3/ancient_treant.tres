@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://c3wod0lc8v0mv"]
+
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="1_62v52"]
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="2_0pdx3"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_b8abn"]
+
+[sub_resource type="Resource" id="Resource_x8yia"]
+script = ExtResource("2_0pdx3")
+effect = 1
+target = 1
+value = 20
+keyword = 5
+
+[resource]
+script = ExtResource("3_b8abn")
+unit_id = "ancient_treant"
+display_name = "Ancient Treant"
+rarity = -1
+role = 3
+cost = 0
+max_hp = 360
+attack_range = 2
+base_threat = 5
+keywords = Array[int]([5, 7])
+keyword_values = {
+5: 35,
+7: 30
+}
+passive_trigger = 9
+passive_trigger_param = 9.0
+passive_effects = Array[Resource]([SubResource("Resource_x8yia")])

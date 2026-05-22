@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_iafh5"]
+
+[resource]
+script = ExtResource("1_iafh5")
+event_id = "extra_pve_legendary"
+event_type = 3
+display_name = "Legendäre Konfrontation"
+description = "Legendary-Gefecht. Sieg: +7 Gold / +4 XP."
+weight = 30
+min_level = 8
+filter_pool = PackedStringArray()
+payload = {
+"difficulty": 5,
+"reward_gold": 7,
+"reward_xp": 4
+}

@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_rqywv"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_hy53i"]
+
+[sub_resource type="Resource" id="Resource_im02l"]
+script = ExtResource("2_hy53i")
+unit_id = "bone_devourer"
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_6hdmt"]
+script = ExtResource("2_hy53i")
+unit_id = "pack_alpha"
+unit_level = 2
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_mif45"]
+script = ExtResource("2_hy53i")
+unit_id = "direhorn"
+unit_level = 2
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_v45n1"]
+script = ExtResource("2_hy53i")
+unit_id = "alpha_wolf"
+unit_level = 3
+board_pos = Vector2i(5, 3)
+
+[resource]
+script = ExtResource("1_rqywv")
+round = 15
+units = Array[Resource]([SubResource("Resource_im02l"), SubResource("Resource_6hdmt"), SubResource("Resource_mif45"), SubResource("Resource_v45n1")])

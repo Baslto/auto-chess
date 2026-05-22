@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_heg8g"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_iq4ly"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_xwa5q"]
+
+[sub_resource type="Resource" id="Resource_66enc"]
+script = ExtResource("2_iq4ly")
+value = 1
+stat = "healing"
+
+[resource]
+script = ExtResource("3_xwa5q")
+unit_id = "sad_pepe"
+display_name = "Sad Pepe"
+rarity = 1
+role = 3
+cost = 2
+max_hp = 240
+attack_range = 3
+action_cooldown_ticks = 100
+keywords = Array[int]([5, 4])
+keyword_values = {
+4: 20.0,
+5: 20
+}
+themes = PackedStringArray("Memes")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_66enc")])

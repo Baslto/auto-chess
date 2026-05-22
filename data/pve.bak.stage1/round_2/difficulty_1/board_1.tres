@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_55085"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_81a13"]
+
+[sub_resource type="Resource" id="Resource_hie7i"]
+script = ExtResource("2_81a13")
+unit_id = "stoneling"
+unit_level = 2
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_rupl0"]
+script = ExtResource("2_81a13")
+unit_id = "thornbeast"
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_aphrk"]
+script = ExtResource("2_81a13")
+unit_id = "embersprite"
+board_pos = Vector2i(3, 0)
+
+[resource]
+script = ExtResource("1_55085")
+round = 2
+units = Array[Resource]([SubResource("Resource_hie7i"), SubResource("Resource_rupl0"), SubResource("Resource_aphrk")])

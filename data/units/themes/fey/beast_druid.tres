@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_qjm8j"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_hvawt"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_6ka2r"]
+
+[sub_resource type="Resource" id="Resource_skxje"]
+script = ExtResource("2_hvawt")
+value = 3
+stat = "damage"
+
+[resource]
+script = ExtResource("3_6ka2r")
+unit_id = "beast_druid"
+display_name = "Beast-Druid"
+rarity = 2
+role = 2
+cost = 3
+max_hp = 320
+attack_range = 2
+action_cooldown_ticks = 100
+base_threat = 7
+keywords = Array[int]([0, 5])
+keyword_values = {
+0: 28,
+5: 12
+}
+themes = PackedStringArray("Fey", "Tiere")
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_skxje")])

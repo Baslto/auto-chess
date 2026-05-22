@@ -1,0 +1,43 @@
+# Godot 4+ specific ignores
+
+# Godot's editor cache & generated files
+.godot/
+.import/
+
+# System/OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts / Exports
+build/
+exports/
+*.translation
+
+# Built game binaries (root)
+auto-chess.exe
+auto-chess.console.exe
+auto-chess.pck
+auto-chess*.zip
+
+# Debug / temp files
+screenshot_debug.png
+screenshot_debug.png.import
+test_err.txt
+test_out.txt
+*.tmp
+*.bak
+
+# Claude Code local settings (machine-specific permissions)
+.claude/settings.local.json
+
+# Unused helper file
+.gitignore.append

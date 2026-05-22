@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bewvadeholt0n"]
+
+[ext_resource type="Script" path="res://scripts/board/bench_slot.gd" id="1_a53bc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o6qni"]
+bg_color = Color(0.14, 0.14, 0.18, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4, 0.4, 0.45, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="BenchSlot" type="PanelContainer" unique_id=1496511159]
+clip_contents = true
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_o6qni")
+script = ExtResource("1_a53bc")

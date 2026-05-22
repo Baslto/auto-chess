@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_te_passive_self"]
+script = ExtResource("1_aed")
+effect = 1
+target = 0
+value = 150
+keyword = 7
+
+[sub_resource type="Resource" id="Resource_te_passive_team"]
+script = ExtResource("1_aed")
+effect = 1
+target = 1
+value = 80
+keyword = 7
+condition_ally_theme = "constructs"
+
+[sub_resource type="Resource" id="Resource_te_active_shield"]
+script = ExtResource("1_aed")
+effect = 1
+target = 1
+value = 180
+keyword = 7
+
+[sub_resource type="Resource" id="Resource_te_active_stun"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 25
+keyword = 3
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "titan_engine"
+display_name = "Titan Engine"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 2000
+action_cooldown_ticks = 16
+base_threat = 14
+keywords = Array[int]([0, 7])
+keyword_values = {
+0: 195,
+7: 120
+}
+themes = PackedStringArray("constructs")
+active_effects = Array[Resource]([SubResource("Resource_te_active_shield"), SubResource("Resource_te_active_stun")])
+mana_cost = 110
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_te_passive_self"), SubResource("Resource_te_passive_team")])

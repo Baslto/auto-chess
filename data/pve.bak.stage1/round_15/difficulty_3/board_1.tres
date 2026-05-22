@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_r01y4"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_crhyo"]
+
+[sub_resource type="Resource" id="Resource_ggs73"]
+script = ExtResource("2_crhyo")
+unit_id = "iron_sentinel"
+unit_level = 3
+board_pos = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_utewf"]
+script = ExtResource("2_crhyo")
+unit_id = "plague_abomination"
+unit_level = 2
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_8dncl"]
+script = ExtResource("2_crhyo")
+unit_id = "void_horror"
+unit_level = 2
+board_pos = Vector2i(5, 2)
+
+[sub_resource type="Resource" id="Resource_dqydb"]
+script = ExtResource("2_crhyo")
+unit_id = "elder_treant"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_q2r1a"]
+script = ExtResource("2_crhyo")
+unit_id = "cinder_dragon"
+unit_level = 2
+board_pos = Vector2i(0, 2)
+
+[resource]
+script = ExtResource("1_r01y4")
+round = 15
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_ggs73"), SubResource("Resource_utewf"), SubResource("Resource_8dncl"), SubResource("Resource_dqydb"), SubResource("Resource_q2r1a")])

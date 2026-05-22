@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_xd3gt"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_0earl"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_ht4fi"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_6u211"]
+
+[sub_resource type="Resource" id="Resource_hbwww"]
+script = ExtResource("1_xd3gt")
+value = 30
+stat = "damage"
+condition_self_hp_pct_below = 50
+
+[sub_resource type="Resource" id="Resource_phljb"]
+script = ExtResource("1_xd3gt")
+value = 1
+stat = "action_targets"
+condition_self_hp_pct_below = 50
+
+[sub_resource type="Resource" id="Resource_qyl1h"]
+script = ExtResource("2_0earl")
+trigger = 3
+effects = Array[Resource]([SubResource("Resource_hbwww"), SubResource("Resource_phljb")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_q7nq7"]
+script = ExtResource("1_xd3gt")
+value = 3
+stat = "damage"
+
+[resource]
+script = ExtResource("4_6u211")
+unit_id = "plus_ultra"
+display_name = "Plus-Ultra"
+rarity = 2
+cost = 3
+max_hp = 420
+action_cooldown_ticks = 80
+base_threat = 8
+keywords = Array[int]([0])
+keyword_values = {
+0: 30
+}
+themes = PackedStringArray("Superheroes")
+crit_chance = 15
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_q7nq7")])
+extra_passives = Array[Resource]([SubResource("Resource_qyl1h")])

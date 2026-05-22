@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_gpjf3"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_mhqf8"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_3pr88"]
+
+[sub_resource type="Resource" id="Resource_q61qi"]
+script = ExtResource("2_mhqf8")
+value = 2
+stat = "healing"
+
+[resource]
+script = ExtResource("3_3pr88")
+unit_id = "unicorn"
+display_name = "Unicorn"
+rarity = 3
+role = 3
+cost = 4
+max_hp = 420
+attack_range = 3
+action_cooldown_ticks = 120
+base_threat = 7
+keywords = Array[int]([5])
+keyword_values = {
+5: 40
+}
+themes = PackedStringArray("Fey")
+passive_trigger = 9
+passive_trigger_param = 2.0
+passive_effects = Array[Resource]([SubResource("Resource_q61qi")])

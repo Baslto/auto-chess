@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_owxba"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_eidam"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_vtqy3"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_3arlr"]
+
+[sub_resource type="Resource" id="Resource_eblqq"]
+script = ExtResource("1_owxba")
+value = 15
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_qtl6o"]
+script = ExtResource("1_owxba")
+value = 10
+stat = "crit_chance"
+
+[sub_resource type="Resource" id="Resource_3iw75"]
+script = ExtResource("2_eidam")
+trigger = 6
+effects = Array[Resource]([SubResource("Resource_eblqq"), SubResource("Resource_qtl6o")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_jeb2n"]
+script = ExtResource("1_owxba")
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("4_3arlr")
+unit_id = "inkblot"
+display_name = "Inkblot"
+rarity = 1
+role = 4
+cost = 2
+max_hp = 230
+action_cooldown_ticks = 60
+keywords = Array[int]([0])
+keyword_values = {
+0: 18
+}
+themes = PackedStringArray("Superheroes")
+crit_chance = 25
+crit_damage_pct = 230
+passive_trigger = 11
+passive_effects = Array[Resource]([SubResource("Resource_jeb2n")])
+extra_passives = Array[Resource]([SubResource("Resource_3iw75")])

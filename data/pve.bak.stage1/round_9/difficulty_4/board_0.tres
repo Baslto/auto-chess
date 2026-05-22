@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_d1737"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_nb53g"]
+
+[sub_resource type="Resource" id="Resource_hryll"]
+script = ExtResource("2_nb53g")
+unit_id = "magma_titan"
+board_pos = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_ji5lk"]
+script = ExtResource("2_nb53g")
+unit_id = "blazing_golem"
+unit_level = 3
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_vqkms"]
+script = ExtResource("2_nb53g")
+unit_id = "plague_wraith"
+unit_level = 2
+board_pos = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_1vh8x"]
+script = ExtResource("2_nb53g")
+unit_id = "ancient_treant"
+unit_level = 3
+board_pos = Vector2i(5, 1)
+
+[sub_resource type="Resource" id="Resource_f8cfq"]
+script = ExtResource("2_nb53g")
+unit_id = "shadow_stalker"
+unit_level = 3
+board_pos = Vector2i(6, 2)
+
+[resource]
+script = ExtResource("1_d1737")
+round = 9
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_hryll"), SubResource("Resource_ji5lk"), SubResource("Resource_vqkms"), SubResource("Resource_1vh8x"), SubResource("Resource_f8cfq")])

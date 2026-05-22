@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_fd_passive"]
+script = ExtResource("1_aed")
+effect = 0
+target = 0
+value = 10
+stat = "damage"
+stat_is_percent = true
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "flame_djinn"
+display_name = "Flame Djinn"
+rarity = -1
+role = 2
+cost = 0
+max_hp = 315
+attack_range = 3
+action_cooldown_ticks = 16
+base_threat = 6
+keywords = Array[int]([0, 1])
+keyword_values = {
+0: 72,
+1: 4
+}
+target_mode = 2
+themes = PackedStringArray("elemental")
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_fd_passive")])

@@ -1,0 +1,11 @@
+class_name LevelRewardType
+extends RefCounted
+
+enum {
+	STAT_BONUS,
+	STAT_BONUS_PCT,
+	KEYWORD_ADD,
+	KEYWORD_UPGRADE,
+	ABILITY_UNLOCK,
+	ABILITY_UPGRADE,
+}

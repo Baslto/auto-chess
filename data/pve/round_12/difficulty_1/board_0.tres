@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_3vren"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_jo8ic"]
+
+[sub_resource type="Resource" id="Resource_dggi0"]
+script = ExtResource("2_jo8ic")
+unit_id = "pack_alpha"
+unit_level = 2
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_g7plh"]
+script = ExtResource("2_jo8ic")
+unit_id = "direhorn"
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_h50op"]
+script = ExtResource("2_jo8ic")
+unit_id = "alpha_wolf"
+unit_level = 3
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_f7bue"]
+script = ExtResource("2_jo8ic")
+unit_id = "spike_boar"
+unit_level = 2
+board_pos = Vector2i(5, 3)
+
+[resource]
+script = ExtResource("1_3vren")
+round = 12
+units = Array[Resource]([SubResource("Resource_dggi0"), SubResource("Resource_g7plh"), SubResource("Resource_h50op"), SubResource("Resource_f7bue")])

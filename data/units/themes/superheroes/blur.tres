@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_jcc4s"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_ks8bk"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_6t2us"]
+
+[sub_resource type="Resource" id="Resource_rfhfi"]
+script = ExtResource("2_ks8bk")
+target = 3
+value = 2
+stat = "damage"
+
+[resource]
+script = ExtResource("3_6t2us")
+unit_id = "blur"
+display_name = "Blur"
+rarity = 2
+role = 3
+cost = 3
+max_hp = 280
+attack_range = 3
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([6])
+keyword_values = {
+6: 40.0
+}
+themes = PackedStringArray("Superheroes")
+passive_trigger = 21
+passive_effects = Array[Resource]([SubResource("Resource_rfhfi")])

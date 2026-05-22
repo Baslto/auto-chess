@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_mmdvc"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_aguih"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_w47xn"]
+
+[sub_resource type="Resource" id="Resource_cixmk"]
+script = ExtResource("2_aguih")
+value = 1
+stat = "burn"
+
+[resource]
+script = ExtResource("3_w47xn")
+unit_id = "powder_monkey"
+display_name = "Powder-Monkey"
+role = 2
+max_hp = 220
+attack_range = 3
+action_cooldown_ticks = 80
+base_threat = 5
+keywords = Array[int]([1])
+keyword_values = {
+1: 3
+}
+themes = PackedStringArray("Piraten")
+passive_trigger = 17
+passive_effects = Array[Resource]([SubResource("Resource_cixmk")])

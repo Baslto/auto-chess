@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_ap6r7"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_62xeo"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ddr88"]
+
+[sub_resource type="Resource" id="Resource_2rfw7"]
+script = ExtResource("2_62xeo")
+value = 3
+stat = "shield"
+
+[resource]
+script = ExtResource("3_ddr88")
+unit_id = "treant"
+display_name = "Treant"
+rarity = 4
+role = 0
+cost = 5
+max_hp = 780
+action_cooldown_ticks = 160
+base_threat = 11
+keywords = Array[int]([7, 4])
+keyword_values = {
+4: 40.0,
+7: 40
+}
+ally_target_mode = 7
+themes = PackedStringArray("Fey")
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_2rfw7")])

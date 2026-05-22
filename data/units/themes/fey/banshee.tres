@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_iaokc"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_4cmqv"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_v5cqq"]
+
+[sub_resource type="Resource" id="Resource_x4u1w"]
+script = ExtResource("2_4cmqv")
+value = 1
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_hebbh"]
+script = ExtResource("2_4cmqv")
+value = 1
+stat = "poison"
+
+[resource]
+script = ExtResource("3_v5cqq")
+unit_id = "banshee"
+display_name = "Banshee"
+rarity = 3
+role = 2
+cost = 4
+max_hp = 360
+attack_range = 3
+action_cooldown_ticks = 100
+base_threat = 7
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 30,
+2: 3
+}
+themes = PackedStringArray("Fey")
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_x4u1w"), SubResource("Resource_hebbh")])

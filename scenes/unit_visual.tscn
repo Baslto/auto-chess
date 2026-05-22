@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://dq4dt2pww4k87"]
+
+[ext_resource type="Script" path="res://scripts/ui/unit_visual.gd" id="1_yk8wg"]
+
+[node name="UnitVisual" type="PanelContainer" unique_id=474192029]
+custom_minimum_size = Vector2(80, 80)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_yk8wg")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=885755555]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="NameRow" type="HBoxContainer" parent="VBox" unique_id=2039857454]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="NameLabel" type="Label" parent="VBox/NameRow" unique_id=1114522600]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unit"
+clip_text = true
+
+[node name="ShieldBadge" type="Label" parent="VBox/NameRow" unique_id=862588568]
+visible = false
+modulate = Color(0.53333336, 0.53333336, 1, 1)
+layout_mode = 2
+text = "🛡 0"
+
+[node name="HpBar" type="ProgressBar" parent="VBox" unique_id=448522706]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+value = 100.0
+show_percentage = false
+
+[node name="ManaBar" type="ProgressBar" parent="VBox" unique_id=1704483529]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+show_percentage = false
+
+[node name="StatusRow" type="HBoxContainer" parent="VBox" unique_id=1326239349]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="BurnLabel" type="Label" parent="VBox/StatusRow" unique_id=638201517]
+visible = false
+modulate = Color(1, 0.53333336, 0.26666668, 1)
+layout_mode = 2
+mouse_filter = 1
+text = "B0"
+
+[node name="PoisonLabel" type="Label" parent="VBox/StatusRow" unique_id=334660116]
+visible = false
+modulate = Color(0.6666667, 0.26666668, 1, 1)
+layout_mode = 2
+mouse_filter = 1
+text = "P0"
+
+[node name="StunLabel" type="Label" parent="VBox/StatusRow" unique_id=1886146976]
+visible = false
+modulate = Color(1, 0.8666667, 0.26666668, 1)
+layout_mode = 2
+mouse_filter = 1
+text = "STUN 0"
+
+[node name="SlowLabel" type="Label" parent="VBox/StatusRow" unique_id=1801545231]
+visible = false
+modulate = Color(0.26666668, 0.8, 1, 1)
+layout_mode = 2
+mouse_filter = 1
+text = "SLOW"

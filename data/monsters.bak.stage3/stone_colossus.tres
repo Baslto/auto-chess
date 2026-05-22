@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://b5pwpyq4h5nb1"]
+
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="1_vwv81"]
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="2_pgg4w"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_xim2k"]
+
+[sub_resource type="Resource" id="Resource_svjdb"]
+script = ExtResource("2_pgg4w")
+effect = 1
+value = 60
+keyword = 7
+
+[resource]
+script = ExtResource("3_xim2k")
+unit_id = "stone_colossus"
+display_name = "Stone Colossus"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 450
+base_threat = 9
+keywords = Array[int]([0])
+keyword_values = {
+0: 40
+}
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_svjdb")])

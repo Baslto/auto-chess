@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_bd_passive_dmg"]
+script = ExtResource("1_aed")
+effect = 1
+target = 5
+target_param = 2
+value = 200
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_bd_passive_poison"]
+script = ExtResource("1_aed")
+effect = 1
+target = 5
+target_param = 2
+value = 3
+keyword = 2
+
+[sub_resource type="Resource" id="Resource_bd_active_dmg"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 150
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_bd_active_poison"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 2
+keyword = 2
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "bone_devourer"
+display_name = "Bone Devourer"
+rarity = -1
+role = 1
+cost = 0
+max_hp = 990
+action_cooldown_ticks = 14
+base_threat = 11
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 165,
+2: 3
+}
+target_mode = 3
+themes = PackedStringArray("beasts")
+active_effects = Array[Resource]([SubResource("Resource_bd_active_dmg"), SubResource("Resource_bd_active_poison")])
+mana_cost = 90
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_bd_passive_dmg"), SubResource("Resource_bd_passive_poison")])

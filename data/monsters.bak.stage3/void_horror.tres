@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://dhusxw3ax8bfs"]
+
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="1_d3pe3"]
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="2_rvp0o"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_cr14n"]
+
+[sub_resource type="Resource" id="Resource_t1cjg"]
+script = ExtResource("1_d3pe3")
+effect = 1
+target = 2
+value = 6
+keyword = 2
+
+[sub_resource type="Resource" id="Resource_x848x"]
+script = ExtResource("1_d3pe3")
+effect = 1
+target = 2
+value = 20
+keyword = 4
+
+[sub_resource type="Resource" id="Resource_ub081"]
+script = ExtResource("1_d3pe3")
+value = 25
+stat = "damage"
+stat_is_percent = true
+
+[resource]
+script = ExtResource("3_cr14n")
+unit_id = "void_horror"
+display_name = "Void Horror"
+rarity = -1
+role = 4
+cost = 0
+max_hp = 545
+base_threat = 7
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 130,
+2: 4
+}
+target_mode = 2
+active_effects = Array[Resource]([SubResource("Resource_t1cjg"), SubResource("Resource_x848x")])
+mana_cost = 70
+passive_trigger = 1
+passive_effects = Array[Resource]([SubResource("Resource_ub081")])

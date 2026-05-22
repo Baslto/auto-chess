@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="2_ud"]
+
+[resource]
+script = ExtResource("2_ud")
+unit_id = "thornling"
+display_name = "Thornling"
+rarity = -1
+role = 3
+cost = 0
+max_hp = 200
+attack_range = 2
+action_cooldown_ticks = 20
+base_threat = 5
+keywords = Array[int]([5, 4])
+keyword_values = {
+5: 18,
+4: 8
+}
+themes = PackedStringArray("fey-wild", "fey")

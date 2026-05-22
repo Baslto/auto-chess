@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_y7kdm"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_cmnd3"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_3w3a8"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_ceypk"]
+
+[sub_resource type="Resource" id="Resource_c1n0m"]
+script = ExtResource("1_y7kdm")
+value = 2
+stat = "burn"
+
+[sub_resource type="Resource" id="Resource_n6oq6"]
+script = ExtResource("1_y7kdm")
+value = 1
+stat = "action_targets"
+
+[sub_resource type="Resource" id="Resource_m4aw7"]
+script = ExtResource("2_cmnd3")
+trigger = 9
+trigger_param = 6.0
+effects = Array[Resource]([SubResource("Resource_c1n0m"), SubResource("Resource_n6oq6")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_6qh04"]
+script = ExtResource("1_y7kdm")
+value = 1
+stat = "burn"
+
+[resource]
+script = ExtResource("4_ceypk")
+unit_id = "eruhaben"
+display_name = "Eruhaben"
+rarity = 2
+role = 2
+cost = 3
+max_hp = 360
+attack_range = 3
+action_cooldown_ticks = 120
+base_threat = 7
+keywords = Array[int]([1])
+keyword_values = {
+1: 5
+}
+themes = PackedStringArray("KoreanMurimReturner")
+mana_cost = 80
+passive_trigger = 17
+passive_effects = Array[Resource]([SubResource("Resource_6qh04")])
+extra_passives = Array[Resource]([SubResource("Resource_m4aw7")])

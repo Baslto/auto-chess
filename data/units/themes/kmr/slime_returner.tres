@@ -1,0 +1,59 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_kclqa"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_25b0t"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_dhb3c"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_f1xad"]
+
+[sub_resource type="Resource" id="Resource_hp75g"]
+script = ExtResource("1_kclqa")
+value = 30
+stat = "hp"
+condition_self_counter = "slow_applied_count"
+condition_self_counter_min = 3
+
+[sub_resource type="Resource" id="Resource_3tsih"]
+script = ExtResource("1_kclqa")
+value = 6
+stat = "damage"
+condition_self_counter = "slow_applied_count"
+condition_self_counter_min = 3
+
+[sub_resource type="Resource" id="Resource_udeav"]
+script = ExtResource("1_kclqa")
+value = 1
+stat = "action_targets"
+condition_self_counter = "slow_applied_count"
+condition_self_counter_min = 3
+
+[sub_resource type="Resource" id="Resource_s6grt"]
+script = ExtResource("2_25b0t")
+trigger = 19
+effects = Array[Resource]([SubResource("Resource_hp75g"), SubResource("Resource_3tsih"), SubResource("Resource_udeav")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_70jxq"]
+script = ExtResource("1_kclqa")
+value = 1
+stat = "hp"
+
+[resource]
+script = ExtResource("4_f1xad")
+unit_id = "slime_returner"
+display_name = "Slime-Returner"
+rarity = 2
+role = 2
+cost = 3
+max_hp = 320
+attack_range = 2
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 12,
+4: 30.0
+}
+themes = PackedStringArray("KoreanMurimReturner", "Memes")
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_70jxq")])
+extra_passives = Array[Resource]([SubResource("Resource_s6grt")])

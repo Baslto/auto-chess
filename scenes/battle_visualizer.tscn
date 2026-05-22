@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cfruymjfhvj7w"]
+
+[ext_resource type="Script" uid="uid://dvl0puor64xhm" path="res://scripts/ui/battle_visualizer.gd" id="1"]
+
+[node name="BattleVisualizer" type="Node" unique_id=2052421907]
+script = ExtResource("1")
+
+[node name="TickTimer" type="Timer" parent="." unique_id=1667026138]
+wait_time = 0.05

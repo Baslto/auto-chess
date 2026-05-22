@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_2fou7"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="2_jkspf"]
+
+[resource]
+script = ExtResource("2_jkspf")
+unit_id = "thornbeast"
+display_name = "Thornbeast"
+rarity = -1
+cost = 0
+max_hp = 185
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 28,
+4: 8
+}

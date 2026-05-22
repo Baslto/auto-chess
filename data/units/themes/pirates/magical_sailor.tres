@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_g4atq"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_mrwwu"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_u0ax6"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_v3nna"]
+
+[sub_resource type="Resource" id="Resource_52qg0"]
+script = ExtResource("1_g4atq")
+value = 12
+stat = "healing"
+
+[sub_resource type="Resource" id="Resource_e57yv"]
+script = ExtResource("1_g4atq")
+value = 10
+stat = "shield"
+
+[sub_resource type="Resource" id="Resource_lpnp7"]
+script = ExtResource("1_g4atq")
+value = 1
+stat = "action_targets"
+
+[sub_resource type="Resource" id="Resource_flx6t"]
+script = ExtResource("2_mrwwu")
+trigger = 7
+effects = Array[Resource]([SubResource("Resource_52qg0"), SubResource("Resource_e57yv"), SubResource("Resource_lpnp7")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_pq6ci"]
+script = ExtResource("1_g4atq")
+value = 1
+stat = "healing"
+
+[sub_resource type="Resource" id="Resource_iecsr"]
+script = ExtResource("1_g4atq")
+value = 1
+stat = "shield"
+
+[resource]
+script = ExtResource("4_v3nna")
+unit_id = "magical_sailor"
+display_name = "Magical Sailor"
+rarity = 1
+role = 3
+cost = 2
+max_hp = 240
+attack_range = 3
+action_cooldown_ticks = 100
+keywords = Array[int]([5, 7])
+keyword_values = {
+5: 20,
+7: 15
+}
+themes = PackedStringArray("Piraten", "MagicalGirls")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_pq6ci"), SubResource("Resource_iecsr")])
+extra_passives = Array[Resource]([SubResource("Resource_flx6t")])

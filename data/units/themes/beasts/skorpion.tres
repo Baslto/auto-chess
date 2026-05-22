@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_oy3yo"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_c1ve0"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_xaycq"]
+
+[sub_resource type="Resource" id="Resource_uwplp"]
+script = ExtResource("2_c1ve0")
+value = 1
+stat = "poison"
+
+[resource]
+script = ExtResource("3_xaycq")
+unit_id = "skorpion"
+display_name = "Skorpion"
+rarity = 3
+role = 4
+cost = 4
+max_hp = 340
+action_cooldown_ticks = 60
+base_threat = 8
+keywords = Array[int]([2])
+keyword_values = {
+2: 7
+}
+themes = PackedStringArray("Tiere")
+crit_chance = 25
+crit_damage_pct = 230
+passive_trigger = 18
+passive_effects = Array[Resource]([SubResource("Resource_uwplp")])

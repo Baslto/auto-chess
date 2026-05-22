@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_yvvp0"]
+
+[resource]
+script = ExtResource("1_yvvp0")
+event_id = "extra_pve_common"
+event_type = 3
+display_name = "Banditen-Überfall"
+description = "Schnelles Common-Gefecht. Sieg: +1 Gold."
+filter_pool = PackedStringArray()
+payload = {
+"difficulty": 1,
+"reward_gold": 1,
+"reward_xp": 0
+}

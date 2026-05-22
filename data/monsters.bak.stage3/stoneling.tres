@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_ohwn8"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="2_54w34"]
+
+[resource]
+script = ExtResource("2_54w34")
+unit_id = "stoneling"
+display_name = "Stoneling"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 240
+keywords = Array[int]([7])
+keyword_values = {
+7: 20
+}

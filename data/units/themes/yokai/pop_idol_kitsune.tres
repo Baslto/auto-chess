@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_j26lf"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_tkc0b"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_djak5"]
+
+[sub_resource type="Resource" id="Resource_5r3tb"]
+script = ExtResource("2_tkc0b")
+value = 6
+stat = "haste"
+
+[resource]
+script = ExtResource("3_djak5")
+unit_id = "pop_idol_kitsune"
+display_name = "Pop-Idol-Kitsune"
+rarity = 1
+role = 3
+cost = 2
+max_hp = 280
+attack_range = 3
+action_cooldown_ticks = 100
+keywords = Array[int]([6, 4])
+keyword_values = {
+4: 20.0,
+6: 24.0
+}
+themes = PackedStringArray("Yokai", "MagicalGirls")
+passive_trigger = 19
+passive_effects = Array[Resource]([SubResource("Resource_5r3tb")])

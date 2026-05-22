@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_lo_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 1
+value = 120
+keyword = 5
+condition_ally_theme = "undead"
+
+[sub_resource type="Resource" id="Resource_lo_active_heal"]
+script = ExtResource("1_aed")
+effect = 1
+target = 1
+value = 150
+keyword = 5
+
+[sub_resource type="Resource" id="Resource_lo_active_poison"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 6
+keyword = 2
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "lich_overlord"
+display_name = "Lich Overlord"
+rarity = -1
+role = 3
+cost = 0
+max_hp = 1540
+attack_range = 2
+action_cooldown_ticks = 14
+base_threat = 9
+keywords = Array[int]([5, 7])
+keyword_values = {
+5: 140,
+7: 80
+}
+themes = PackedStringArray("undead")
+active_effects = Array[Resource]([SubResource("Resource_lo_active_heal"), SubResource("Resource_lo_active_poison")])
+mana_cost = 110
+passive_trigger = 7
+passive_effects = Array[Resource]([SubResource("Resource_lo_passive")])

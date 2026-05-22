@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_3vren"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_jo8ic"]
+
+[sub_resource type="Resource" id="Resource_dggi0"]
+script = ExtResource("2_jo8ic")
+unit_id = "stone_colossus"
+unit_level = 3
+board_pos = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_g7plh"]
+script = ExtResource("2_jo8ic")
+unit_id = "blazing_golem"
+unit_level = 3
+board_pos = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_h50op"]
+script = ExtResource("2_jo8ic")
+unit_id = "ancient_treant"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_f7bue"]
+script = ExtResource("2_jo8ic")
+unit_id = "shadow_stalker"
+unit_level = 3
+board_pos = Vector2i(5, 2)
+
+[resource]
+script = ExtResource("1_3vren")
+round = 12
+units = Array[Resource]([SubResource("Resource_dggi0"), SubResource("Resource_g7plh"), SubResource("Resource_h50op"), SubResource("Resource_f7bue")])

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_r81xs"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_omutk"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_b3y7d"]
+
+[sub_resource type="Resource" id="Resource_ldf7d"]
+script = ExtResource("2_omutk")
+value = 1
+stat = "shield"
+
+[resource]
+script = ExtResource("3_b3y7d")
+unit_id = "dryad"
+display_name = "Dryad"
+rarity = 1
+role = 0
+cost = 2
+max_hp = 400
+action_cooldown_ticks = 100
+base_threat = 8
+keywords = Array[int]([5, 7])
+keyword_values = {
+5: 18,
+7: 16
+}
+themes = PackedStringArray("Fey")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_ldf7d")])

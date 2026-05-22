@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_yx4xj"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_gaq6i"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_83tiy"]
+
+[sub_resource type="Resource" id="Resource_udm1o"]
+script = ExtResource("2_gaq6i")
+value = 6
+stat = "haste"
+
+[resource]
+script = ExtResource("3_83tiy")
+unit_id = "ice_cream_truck"
+display_name = "Ice-Cream-Truck"
+rarity = 2
+role = 3
+cost = 3
+max_hp = 360
+attack_range = 3
+action_cooldown_ticks = 120
+keywords = Array[int]([5, 6])
+keyword_values = {
+5: 24,
+6: 30.0
+}
+themes = PackedStringArray("Fahrzeuge")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_udm1o")])

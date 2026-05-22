@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_sr_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 3
+value = 4
+keyword = 1
+
+[sub_resource type="Resource" id="Resource_sr_active"]
+script = ExtResource("1_aed")
+effect = 0
+target = 1
+value = 25
+stat = "damage"
+stat_is_percent = true
+condition_ally_theme = "demonic"
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "soul_render"
+display_name = "Soul Render"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 1280
+action_cooldown_ticks = 17
+base_threat = 12
+keywords = Array[int]([0, 1])
+keyword_values = {
+0: 130,
+1: 5
+}
+themes = PackedStringArray("demonic")
+active_effects = Array[Resource]([SubResource("Resource_sr_active")])
+mana_cost = 90
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_sr_passive")])

@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_fw_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 3
+value = 5
+keyword = 3
+
+[sub_resource type="Resource" id="Resource_fw_active_buff"]
+script = ExtResource("1_aed")
+effect = 0
+target = 1
+value = 25
+stat = "damage"
+stat_is_percent = true
+condition_ally_theme = "beasts"
+
+[sub_resource type="Resource" id="Resource_fw_active_stun"]
+script = ExtResource("1_aed")
+effect = 1
+target = 6
+target_param = 2
+value = 15
+keyword = 3
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "forest_warden"
+display_name = "Forest Warden"
+rarity = -1
+role = 0
+cost = 0
+max_hp = 1300
+action_cooldown_ticks = 17
+base_threat = 12
+keywords = Array[int]([0, 3])
+keyword_values = {
+0: 130,
+3: 10
+}
+themes = PackedStringArray("beasts")
+active_effects = Array[Resource]([SubResource("Resource_fw_active_buff"), SubResource("Resource_fw_active_stun")])
+mana_cost = 95
+passive_trigger = 3
+passive_effects = Array[Resource]([SubResource("Resource_fw_passive")])

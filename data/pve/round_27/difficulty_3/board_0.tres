@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_7kdxj"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_ymmoj"]
+
+[sub_resource type="Resource" id="Resource_umxek"]
+script = ExtResource("2_ymmoj")
+unit_id = "primal_titan"
+unit_level = 3
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_obii3"]
+script = ExtResource("2_ymmoj")
+unit_id = "forest_warden"
+unit_level = 3
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_vlvan"]
+script = ExtResource("2_ymmoj")
+unit_id = "bone_devourer"
+unit_level = 3
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_dsvmw"]
+script = ExtResource("2_ymmoj")
+unit_id = "direhorn"
+unit_level = 3
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_ppxx3"]
+script = ExtResource("2_ymmoj")
+unit_id = "pack_alpha"
+unit_level = 3
+board_pos = Vector2i(1, 3)
+
+[sub_resource type="Resource" id="Resource_728xe"]
+script = ExtResource("2_ymmoj")
+unit_id = "venomfang_serpent"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_7kdxj")
+round = 27
+difficulty = 3
+units = Array[Resource]([SubResource("Resource_umxek"), SubResource("Resource_obii3"), SubResource("Resource_vlvan"), SubResource("Resource_dsvmw"), SubResource("Resource_ppxx3"), SubResource("Resource_728xe")])

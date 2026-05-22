@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_msulq"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_7oepj"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_enh0r"]
+
+[sub_resource type="Resource" id="Resource_uw2wp"]
+script = ExtResource("2_7oepj")
+value = 2
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_umby8"]
+script = ExtResource("2_7oepj")
+value = 1
+stat = "poison"
+
+[resource]
+script = ExtResource("3_enh0r")
+unit_id = "rust_bucket_666"
+display_name = "RUST-BUCKET-666"
+rarity = 2
+role = 2
+cost = 3
+max_hp = 340
+action_cooldown_ticks = 80
+base_threat = 7
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 26,
+2: 2
+}
+themes = PackedStringArray("Roboter", "Piraten")
+crit_chance = 15
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_uw2wp"), SubResource("Resource_umby8")])

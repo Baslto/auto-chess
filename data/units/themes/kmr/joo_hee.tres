@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_cv0at"]
+[ext_resource type="Script" path="res://scripts/data/passive_data.gd" id="2_l8ynx"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="3_0lu0o"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="4_m6eoq"]
+
+[sub_resource type="Resource" id="Resource_jc5tx"]
+script = ExtResource("1_cv0at")
+value = 12
+stat = "healing"
+condition_self_hp_pct_below = 50
+
+[sub_resource type="Resource" id="Resource_iop8y"]
+script = ExtResource("1_cv0at")
+value = 1
+stat = "action_targets"
+condition_self_hp_pct_below = 50
+
+[sub_resource type="Resource" id="Resource_vo8o2"]
+script = ExtResource("2_l8ynx")
+trigger = 3
+effects = Array[Resource]([SubResource("Resource_jc5tx"), SubResource("Resource_iop8y")])
+once_per_fight = true
+
+[sub_resource type="Resource" id="Resource_828du"]
+script = ExtResource("1_cv0at")
+value = 1
+stat = "healing"
+
+[resource]
+script = ExtResource("4_m6eoq")
+unit_id = "joo_hee"
+display_name = "Joo-Hee"
+role = 3
+max_hp = 220
+attack_range = 3
+action_cooldown_ticks = 100
+base_threat = 5
+keywords = Array[int]([5])
+keyword_values = {
+5: 18
+}
+themes = PackedStringArray("KoreanMurimReturner")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_828du")])
+extra_passives = Array[Resource]([SubResource("Resource_vo8o2")])

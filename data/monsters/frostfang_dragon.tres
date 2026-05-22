@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_fd_passive"]
+script = ExtResource("1_aed")
+effect = 1
+target = 3
+value = 3
+keyword = 4
+
+[sub_resource type="Resource" id="Resource_fd_active_dmg"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 380
+keyword = 0
+
+[sub_resource type="Resource" id="Resource_fd_active_slow"]
+script = ExtResource("1_aed")
+effect = 1
+target = 2
+value = 25
+keyword = 4
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "frostfang_dragon"
+display_name = "Frostfang Dragon"
+rarity = -1
+role = 2
+cost = 0
+max_hp = 1350
+attack_range = 4
+action_cooldown_ticks = 12
+base_threat = 13
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 295,
+4: 18
+}
+target_mode = 2
+themes = PackedStringArray("nordic-frost", "nordic")
+active_effects = Array[Resource]([SubResource("Resource_fd_active_dmg"), SubResource("Resource_fd_active_slow")])
+mana_cost = 120
+passive_trigger = 2
+passive_effects = Array[Resource]([SubResource("Resource_fd_passive")])

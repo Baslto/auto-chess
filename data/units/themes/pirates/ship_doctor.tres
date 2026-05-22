@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_l8cv1"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_66cgt"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_772tf"]
+
+[sub_resource type="Resource" id="Resource_sqrph"]
+script = ExtResource("2_66cgt")
+value = 1
+stat = "healing"
+
+[resource]
+script = ExtResource("3_772tf")
+unit_id = "ship_doctor"
+display_name = "Ship-Doctor"
+role = 3
+max_hp = 240
+attack_range = 3
+action_cooldown_ticks = 100
+base_threat = 5
+keywords = Array[int]([2, 5])
+keyword_values = {
+2: 1,
+5: 18
+}
+themes = PackedStringArray("Piraten")
+passive_trigger = 14
+passive_effects = Array[Resource]([SubResource("Resource_sqrph")])

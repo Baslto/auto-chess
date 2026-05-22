@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_nvh21"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_fkqij"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_pc7mu"]
+
+[sub_resource type="Resource" id="Resource_ix051"]
+script = ExtResource("2_fkqij")
+value = 5
+stat = "hp"
+
+[resource]
+script = ExtResource("3_pc7mu")
+unit_id = "kappa"
+display_name = "Kappa"
+role = 0
+max_hp = 380
+action_cooldown_ticks = 100
+base_threat = 8
+keywords = Array[int]([4])
+keyword_values = {
+4: 30.0
+}
+themes = PackedStringArray("Yokai")
+passive_trigger = 19
+passive_effects = Array[Resource]([SubResource("Resource_ix051")])

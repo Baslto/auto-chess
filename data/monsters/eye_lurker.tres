@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="2_ud"]
+
+[resource]
+script = ExtResource("2_ud")
+unit_id = "eye_lurker"
+display_name = "Eye Lurker"
+rarity = -1
+role = 4
+cost = 0
+max_hp = 175
+action_cooldown_ticks = 16
+base_threat = 5
+keywords = Array[int]([0, 2])
+keyword_values = {
+0: 40,
+2: 1
+}
+target_mode = 2
+themes = PackedStringArray("eldritch")

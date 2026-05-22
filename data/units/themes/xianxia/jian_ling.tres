@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_lyrcq"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_8qpt6"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_0pmi0"]
+
+[sub_resource type="Resource" id="Resource_48slp"]
+script = ExtResource("2_8qpt6")
+value = 2
+stat = "damage"
+
+[sub_resource type="Resource" id="Resource_5w74u"]
+script = ExtResource("2_8qpt6")
+value = 1
+stat = "crit_chance"
+
+[resource]
+script = ExtResource("3_0pmi0")
+unit_id = "jian_ling"
+display_name = "Jian Ling"
+rarity = 2
+role = 2
+cost = 3
+max_hp = 220
+attack_range = 2
+action_cooldown_ticks = 60
+base_threat = 7
+keywords = Array[int]([0])
+keyword_values = {
+0: 25
+}
+themes = PackedStringArray("Xianxia")
+crit_chance = 25
+passive_trigger = 11
+passive_effects = Array[Resource]([SubResource("Resource_48slp"), SubResource("Resource_5w74u")])

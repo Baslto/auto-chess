@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://her54vg4x63f"]
+
+[ext_resource type="Script" path="res://scripts/ui/match_history_card_v2.gd" id="1_script"]
+
+[sub_resource type="StyleBoxFlat" id="SB_card"]
+bg_color = Color(0.085, 0.075, 0.065, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.25, 0.22, 0.15, 0.6)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="MatchHistoryCardV2" type="PanelContainer"]
+custom_minimum_size = Vector2(0, 100)
+theme_override_styles/panel = SubResource("SB_card")
+script = ExtResource("1_script")
+
+[node name="Layout" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="ResultStrip" type="ColorRect" parent="Layout"]
+custom_minimum_size = Vector2(6, 0)
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(0.4, 0.4, 0.4, 1)
+
+[node name="Content" type="MarginContainer" parent="Layout"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="InnerHBox" type="HBoxContainer" parent="Layout/Content"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="LeftBlock" type="VBoxContainer" parent="Layout/Content/InnerHBox"]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ResultLabel" type="Label" parent="Layout/Content/InnerHBox/LeftBlock"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.75)
+theme_override_constants/outline_size = 3
+text = "—"
+
+[node name="RoundLabel" type="Label" parent="Layout/Content/InnerHBox/LeftBlock"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 0.82, 0.7, 0.85)
+theme_override_font_sizes/font_size = 13
+text = "Runde —"
+
+[node name="BoardRow" type="HBoxContainer" parent="Layout/Content/InnerHBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="Spacer" type="Control" parent="Layout/Content/InnerHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="StatsBlock" type="VBoxContainer" parent="Layout/Content/InnerHBox"]
+custom_minimum_size = Vector2(140, 0)
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="KdaLabel" type="Label" parent="Layout/Content/InnerHBox/StatsBlock"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.95, 0.78, 1)
+theme_override_font_sizes/font_size = 16
+text = "— / — / —"
+horizontal_alignment = 1
+
+[node name="EconLabel" type="Label" parent="Layout/Content/InnerHBox/StatsBlock"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.74, 0.62, 0.85)
+theme_override_font_sizes/font_size = 12
+text = "Lvl — · — Gold"
+horizontal_alignment = 1
+
+[node name="DateBlock" type="VBoxContainer" parent="Layout/Content/InnerHBox"]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="DateLabel" type="Label" parent="Layout/Content/InnerHBox/DateBlock"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.74, 0.62, 0.85)
+theme_override_font_sizes/font_size = 12
+text = "—"
+horizontal_alignment = 2

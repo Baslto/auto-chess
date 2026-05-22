@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_f5x4y"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_gi38k"]
+
+[sub_resource type="Resource" id="Resource_n8qj3"]
+script = ExtResource("2_gi38k")
+unit_id = "bone_devourer"
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_hpx3q"]
+script = ExtResource("2_gi38k")
+unit_id = "pack_alpha"
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_d86tt"]
+script = ExtResource("2_gi38k")
+unit_id = "alpha_wolf"
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_0ofet"]
+script = ExtResource("2_gi38k")
+unit_id = "dire_wolf"
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_ynstw"]
+script = ExtResource("2_gi38k")
+unit_id = "carrion_crow"
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_f5x4y")
+difficulty = 5
+units = Array[Resource]([SubResource("Resource_n8qj3"), SubResource("Resource_hpx3q"), SubResource("Resource_d86tt"), SubResource("Resource_0ofet"), SubResource("Resource_ynstw")])

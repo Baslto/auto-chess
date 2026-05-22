@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_5jvw6"]
+
+[resource]
+script = ExtResource("1_5jvw6")
+event_id = "extra_pve_ultra"
+event_type = 3
+display_name = "Ultra-Heimsuchung"
+description = "Ultra-Gefecht. Sieg: +5 Gold / +3 XP."
+weight = 40
+min_level = 7
+filter_pool = PackedStringArray()
+payload = {
+"difficulty": 4,
+"reward_gold": 5,
+"reward_xp": 3
+}

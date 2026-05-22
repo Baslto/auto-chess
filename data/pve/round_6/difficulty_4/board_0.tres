@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_ar5sr"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_4llfx"]
+
+[sub_resource type="Resource" id="Resource_fc2e0"]
+script = ExtResource("2_4llfx")
+unit_id = "bone_devourer"
+board_pos = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_cexi4"]
+script = ExtResource("2_4llfx")
+unit_id = "pack_alpha"
+board_pos = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_bmcyl"]
+script = ExtResource("2_4llfx")
+unit_id = "alpha_wolf"
+unit_level = 2
+board_pos = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_tvai6"]
+script = ExtResource("2_4llfx")
+unit_id = "spike_boar"
+board_pos = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_n5r2b"]
+script = ExtResource("2_4llfx")
+unit_id = "venomfang_serpent"
+board_pos = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_guhh5"]
+script = ExtResource("2_4llfx")
+unit_id = "carrion_crow"
+unit_level = 2
+board_pos = Vector2i(2, 1)
+
+[resource]
+script = ExtResource("1_ar5sr")
+round = 6
+difficulty = 4
+units = Array[Resource]([SubResource("Resource_fc2e0"), SubResource("Resource_cexi4"), SubResource("Resource_bmcyl"), SubResource("Resource_tvai6"), SubResource("Resource_n5r2b"), SubResource("Resource_guhh5")])

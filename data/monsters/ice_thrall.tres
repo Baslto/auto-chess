@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="2_ud"]
+
+[resource]
+script = ExtResource("2_ud")
+unit_id = "ice_thrall"
+display_name = "Ice Thrall"
+rarity = -1
+role = 1
+cost = 0
+max_hp = 185
+action_cooldown_ticks = 18
+base_threat = 6
+keywords = Array[int]([0, 4])
+keyword_values = {
+0: 30,
+4: 5
+}
+target_mode = 3
+themes = PackedStringArray("nordic-frost", "nordic")

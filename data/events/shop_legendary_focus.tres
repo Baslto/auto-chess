@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EventData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1_t8ir4"]
+
+[resource]
+script = ExtResource("1_t8ir4")
+event_id = "shop_legendary_focus"
+display_name = "Legendary-Focus-Shop"
+description = "Standard-Pool mit +40% Legendary-Chance."
+weight = 60
+min_level = 7
+filter_mode = 3
+filter_pool = PackedStringArray()
+rarity_focus = 4
+payload = {
+"boost": 0.4
+}

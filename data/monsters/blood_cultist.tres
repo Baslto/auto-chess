@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_bc_passive"]
+script = ExtResource("1_aed")
+effect = 0
+target = 0
+value = 15
+stat = "damage"
+stat_is_percent = true
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "blood_cultist"
+display_name = "Blood Cultist"
+rarity = -1
+role = 3
+cost = 0
+max_hp = 380
+attack_range = 2
+action_cooldown_ticks = 18
+base_threat = 6
+keywords = Array[int]([5, 1])
+keyword_values = {
+5: 28,
+1: 2
+}
+themes = PackedStringArray("demonic")
+passive_trigger = 7
+passive_effects = Array[Resource]([SubResource("Resource_bc_passive")])

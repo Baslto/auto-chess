@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="PveBoard" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/pve_board.gd" id="1_dt1u3"]
+[ext_resource type="Script" path="res://scripts/data/ghost_unit.gd" id="2_a5vxd"]
+
+[sub_resource type="Resource" id="Resource_e01st"]
+script = ExtResource("2_a5vxd")
+unit_id = "iron_sentinel"
+board_pos = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_g44ji"]
+script = ExtResource("2_a5vxd")
+unit_id = "venomcoil"
+unit_level = 3
+board_pos = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_6hsfg"]
+script = ExtResource("2_a5vxd")
+unit_id = "frost_wyvern"
+unit_level = 2
+board_pos = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_eybtp"]
+script = ExtResource("2_a5vxd")
+unit_id = "ancient_treant"
+unit_level = 3
+board_pos = Vector2i(3, 1)
+
+[resource]
+script = ExtResource("1_dt1u3")
+round = 12
+units = Array[Resource]([SubResource("Resource_e01st"), SubResource("Resource_g44ji"), SubResource("Resource_6hsfg"), SubResource("Resource_eybtp")])

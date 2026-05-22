@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://ci7v6hkc44k7p"]
+
+[ext_resource type="Script" uid="uid://ikpsdunguqhl" path="res://scripts/data/ability_effect_data.gd" id="1_341f1"]
+[ext_resource type="Script" uid="uid://dcl6rbkcn8504" path="res://scripts/data/level_reward_entry.gd" id="2_oj0pc"]
+[ext_resource type="Script" uid="uid://b5ppiy7q8idl4" path="res://scripts/data/unit_data.gd" id="3_y2ksl"]
+
+[sub_resource type="Resource" id="Resource_ys5ky"]
+script = ExtResource("1_341f1")
+effect = 1
+target = 2
+value = 6
+keyword = 2
+
+[sub_resource type="Resource" id="Resource_enij8"]
+script = ExtResource("1_341f1")
+effect = 1
+target = 2
+value = 2
+keyword = 2
+
+[resource]
+script = ExtResource("3_y2ksl")
+unit_id = "plague_abomination"
+display_name = "Plague Abomination"
+rarity = -1
+cost = 0
+max_hp = 600
+base_threat = 9
+keywords = Array[int]([2, 4])
+keyword_values = {
+2: 5,
+4: 15
+}
+active_effects = Array[Resource]([SubResource("Resource_ys5ky")])
+mana_cost = 90
+passive_trigger = 9
+passive_trigger_param = 7.0
+passive_effects = Array[Resource]([SubResource("Resource_enij8")])

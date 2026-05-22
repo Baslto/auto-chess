@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="1_aed"]
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="2_lre"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_ud"]
+
+[sub_resource type="Resource" id="Resource_pa_passive"]
+script = ExtResource("1_aed")
+effect = 0
+target = 1
+value = 10
+stat = "damage"
+stat_is_percent = true
+condition_ally_theme = "beasts"
+
+[sub_resource type="Resource" id="Resource_pa_active"]
+script = ExtResource("1_aed")
+effect = 0
+target = 1
+value = 15
+stat = "damage"
+stat_is_percent = true
+
+[resource]
+script = ExtResource("3_ud")
+unit_id = "pack_alpha"
+display_name = "Pack Alpha"
+rarity = -1
+role = 1
+cost = 0
+max_hp = 690
+action_cooldown_ticks = 15
+base_threat = 9
+keywords = Array[int]([0])
+keyword_values = {
+0: 115
+}
+target_mode = 3
+themes = PackedStringArray("beasts")
+active_effects = Array[Resource]([SubResource("Resource_pa_active")])
+mana_cost = 80
+passive_trigger = 6
+passive_effects = Array[Resource]([SubResource("Resource_pa_passive")])

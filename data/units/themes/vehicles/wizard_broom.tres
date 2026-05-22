@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="UnitData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/level_reward_entry.gd" id="1_1ue4p"]
+[ext_resource type="Script" path="res://scripts/data/ability_effect_data.gd" id="2_rc377"]
+[ext_resource type="Script" path="res://scripts/data/unit_data.gd" id="3_2i2fd"]
+
+[sub_resource type="Resource" id="Resource_66m1o"]
+script = ExtResource("2_rc377")
+value = 1
+stat = "damage"
+
+[resource]
+script = ExtResource("3_2i2fd")
+unit_id = "wizard_broom"
+display_name = "Wizard-Broom"
+rarity = 1
+role = 2
+cost = 2
+max_hp = 240
+attack_range = 2
+action_cooldown_ticks = 60
+base_threat = 7
+keywords = Array[int]([0])
+keyword_values = {
+0: 20
+}
+themes = PackedStringArray("Fahrzeuge", "Fey")
+crit_chance = 25
+crit_damage_pct = 220
+passive_trigger = 11
+passive_effects = Array[Resource]([SubResource("Resource_66m1o")])
